@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Dorflex-DD/TCPDesk-releases?label=vers%C3%A3o&color=0B5CAD" alt="Versão"></a>
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Dorflex-DD/TCPDesk-releases?label=vers%C3%A3o&amp;color=0B5CAD" alt="Versão"></a>
   <img src="https://img.shields.io/badge/Windows-x64-0078D4" alt="Windows x64">
   <img src="https://img.shields.io/badge/.NET-11-512BD4" alt=".NET 11">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-2EA44F" alt="Português e inglês">
@@ -55,15 +55,9 @@ Senhas protegidas pelo Windows, nunca em texto aberto. Códigos OTP no próprio 
 2. **Conecte** — dois cliques abrem o terminal: SSH, Telnet, serial, RDP ou console pela rede. Abra vários lado a lado ou um grupo salvo inteiro.
 3. **Trabalhe em escala** — rode comandos em vários equipamentos de uma vez, envie arquivos em lote e tenha o log de cada sessão na pasta do equipamento.
 
-## Novidades — v1.7.55
+## Novidades
 
-- Pesquisar e filtro das Sessões aceitam várias palavras em qualquer ordem (ex.: "honda core" ou "core honda").
-- Painéis da esquerda (Sessões, Favoritos, Recentes, Sessões abertas) com a mesma largura, fixos ou por cima.
-- Terminais abertos sem grupo voltam a ter o atalho na barra lateral, com a lista ao clicar e Salvar grupo no botão direito.
-- Efeito de zoom ao passar o mouse em todos os ícones da árvore Sessões e no cofre, sem mudar a altura das linhas.
-- Registro de atividade saiu da barra lateral: agora é um botão no canto direito da linha das abas.
-- Sessão encerrada: Enter reconecta e F fecha a aba.
-- Conexão rápida mais compacta: título na barra, Credencial e Socks numa linha e Salvar em no rodapé.
+[Ver as novidades da versão estável](https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest).
 
 ## Funcionalidades
 
@@ -168,15 +162,9 @@ Passwords protected by Windows, never in plain text. OTP codes inside the app. U
 2. **Connect** — a double click opens the terminal: SSH, Telnet, serial, RDP or network console. Open several side by side or a whole saved group.
 3. **Work at scale** — run commands on many devices at once, send files in batch and keep each session's log in the device folder.
 
-## What's new — v1.7.55
+## What's new
 
-- Search and the Sessions filter accept several words in any order (e.g. "honda core" or "core honda").
-- Left panels (Sessions, Favorites, Recent, Open sessions) have the same width, pinned or floating.
-- Open terminals without a group get their shortcut in the side bar again, with the list on click and Save group on right-click.
-- Hover zoom on every icon of the Sessions tree and on the vault, without changing the row height.
-- Activity log left the side bar: it is now a button at the right end of the tab row.
-- Session ended: Enter reconnects and F closes the tab.
-- More compact Quick connect: title in the title bar, Credential and Socks on one line and Save in at the bottom.
+[Read the latest release notes](https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest).
 
 <a id="features"></a>
 
