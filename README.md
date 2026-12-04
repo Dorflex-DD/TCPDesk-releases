@@ -1,226 +1,149 @@
 <p align="center">
-  <img src="imagens/pt/00-banner.png" alt="TCPDesk" width="100%">
+  <img src="imagens/v4/01-moderno-escuro.png" alt="TCPDesk — Visual Moderno Escuro" width="100%">
+</p>
+
+<h1 align="center">TCPDesk</h1>
+
+<p align="center">
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Dorflex-DD/TCPDesk-releases?label=vers%C3%A3o&amp;color=0B5CAD" alt="Versão estável"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D4" alt="Windows 10 e 11 x64">
+  <img src="https://img.shields.io/badge/WinUI%203-.NET%2011%20Native%20AOT-512BD4" alt="WinUI 3 .NET 11 Native AOT">
+  <img src="https://img.shields.io/badge/Motor-Rust%20Nativo-B7410E" alt="Motor em Rust">
+  <img src="https://img.shields.io/badge/Visuais-Moderno%20%7C%20Padr%C3%A3o%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 Visuais Integrados">
+  <img src="https://img.shields.io/badge/Atualiza%C3%A7%C3%A3o-ECDSA%20P--256-F28C28" alt="Assinatura ECDSA P-256">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Dorflex-DD/TCPDesk-releases?label=vers%C3%A3o&amp;color=0B5CAD" alt="Versão"></a>
-  <img src="https://img.shields.io/badge/Windows-x64-0078D4" alt="Windows x64">
-  <img src="https://img.shields.io/badge/.NET-11-512BD4" alt=".NET 11">
-  <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-2EA44F" alt="Português e inglês">
-  <img src="https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-autom%C3%A1tica-F28C28" alt="Atualização automática">
+  <b>Estação completa de redes para Windows: terminais SSH, Telnet, Serial e TCP em grade dividida, execução em massa paralela, gerenciador SFTP/SCP, cofres com busca instantânea SQLite FTS5, ferramentas de diagnóstico em Rust e 3 visuais integrados no mesmo aplicativo.</b><br>
+  <sub><i>Complete Windows network workstation: split-grid SSH, Telnet, Serial and TCP terminals, parallel bulk execution, dual-pane SFTP/SCP file manager, SQLite FTS5 instant search, native Rust diagnostic tools and 3 integrated visual styles in a single executable.</i></sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest"><b>⬇️ Baixar a versão mais nova</b></a> ·
-  <a href="#funcionalidades">Funcionalidades</a> ·
-  <a href="#fotos">Fotos</a> ·
-  <a href="#instalar">Instalar</a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest"><b>⬇️ Baixar versão / Download</b></a> ·
+  <a href="#os-3-visuais-integrados-na-mesma-versão">3 Visuais</a> ·
+  <a href="#principais-funcionalidades">Funcionalidades</a> ·
+  <a href="#galeria-de-telas-e-menus">Galeria</a> ·
+  <a href="#instalação-requisitos-e-segurança">Instalação</a> ·
   <a href="#english">English</a>
 </p>
 
----
-
-**O TCPDesk reúne num lugar só tudo o que quem cuida de rede usa no dia a dia:** terminais SSH, Telnet, serial e RDP em abas, comandos em dezenas de equipamentos ao mesmo tempo, transferência de arquivos, credenciais protegidas, túneis SOCKS e servidores de rede, organizados em cofres e pastas.
-
-<p align="center">
-  <img src="imagens/pt/demo.gif" alt="TCPDesk em uso: abrir um equipamento, ver a saída, dividir a tela e trocar para o tema escuro" width="100%">
-</p>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🗂️ Organizado
-Cofres e pastas por rede, cliente ou local. A pasta passa para os equipamentos a credencial, o protocolo, a porta e o SOCKS. Busca em tudo com **Ctrl+Shift+P**.
-
-</td>
-<td width="33%" valign="top">
-
-### ⚡ Rápido
-Abra o mesmo conjunto de terminais com um clique (**Grupos salvos**), divida a tela e digite em várias abas ao mesmo tempo (**Terminal sincronizado**).
-
-</td>
-<td width="33%" valign="top">
-
-### 🔒 Seguro
-Senhas protegidas pelo Windows, nunca em texto aberto. Códigos OTP no próprio app. Atualização só por HTTPS e só com o SHA-256 conferido.
-
-</td>
-</tr>
-</table>
-
-## Como funciona
-
-1. **Organize** — crie cofres e pastas e cadastre os equipamentos (ou cole uma lista). A pasta passa para eles a credencial, o protocolo, a porta e o SOCKS.
-2. **Conecte** — dois cliques abrem o terminal: SSH, Telnet, serial, RDP ou console pela rede. Abra vários lado a lado ou um grupo salvo inteiro.
-3. **Trabalhe em escala** — rode comandos em vários equipamentos de uma vez, envie arquivos em lote e tenha o log de cada sessão na pasta do equipamento.
-
-## Novidades
-
-[Ver as novidades da versão estável](https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest).
-
-## Funcionalidades
-
-| | |
-|---|---|
-| 🖥️ **Terminais** | SSH, Telnet, serial e RDP em abas; tela dividida lado a lado ou em cima e embaixo; localizar na saída; log por sessão e histórico de logs. |
-| 🚀 **Execução em massa** | Os mesmos comandos em dezenas de equipamentos ao mesmo tempo, com o resultado de cada um na própria linha; exportação e histórico das execuções. |
-| 🧩 **Macros e ações ao entrar** | Usuário, senha, OTP e comandos iniciais enviados sozinhos ao conectar. |
-| 📁 **Arquivos** | SFTP, SCP, FTP, FTPS, TFTP, WebDAV, WebDAVS e S3; enviar e baixar em lote para vários equipamentos. |
-| 🔑 **Credenciais e OTP** | Credenciais compartilhadas por pasta, guardadas com a proteção do Windows; códigos de dois fatores gerados no app. |
-| 🌐 **SOCKS e proxy** | Cliente SOCKS e proxy por pasta ou por equipamento, com herança. |
-| 🛠️ **Servidores locais** | SOCKS, proxy HTTP/HTTPS, FTP, SFTP, SSH, TFTP, HTTP, SNMP e servidor de console. |
-| ⭐ **Do seu jeito** | Favoritos, recentes, notas, Lixeira com Desfazer, tema claro e escuro, oito cores de destaque, escala da interface. |
-| 🌎 **Português e inglês** | Todas as telas nos dois idiomas; o instalador também. |
-| 🔄 **Sempre atualizado** | O app avisa da versão nova e se atualiza sozinho, mantendo os seus dados. |
-
-## Fotos
-
-<p align="center">
-  <img src="imagens/pt/02-lado-a-lado.png" alt="Dois terminais lado a lado" width="100%"><br>
-  <sub>Dois equipamentos lado a lado, cada um com a sua barra de conexão.</sub>
-</p>
-
-| Tema escuro | Execução em massa |
-|:---:|:---:|
-| <img src="imagens/pt/03-tema-escuro.png" alt="Tema escuro"> | <img src="imagens/pt/04-execucao-em-massa.png" alt="Execução em massa"> |
-| **Propriedades da pasta** | **Grupos salvos** |
-| <img src="imagens/pt/05-propriedades-da-pasta.png" alt="Propriedades da pasta"> | <img src="imagens/pt/07-grupos-salvos.png" alt="Grupos salvos"> |
-| **Configurações** | **Sessões e terminal** |
-| <img src="imagens/pt/06-configuracoes.png" alt="Configurações"> | <img src="imagens/pt/01-principal.png" alt="Sessões e terminal"> |
-
-<sub>Todas as imagens usam dados fictícios.</sub>
-
-## Instalar
-
-1. Baixe na [página da versão mais nova](https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest):
-   - **Portátil (.zip)**: extraia e abra o `TCPDesk.exe`. Nada é gravado fora da pasta do app.
-   - **Instalador (.msi)**: instala só para o seu usuário, sem administrador. Para atualizar, instale por cima; os dados continuam.
-2. Os dois precisam do [Microsoft .NET 11 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/11.0).
-
-O instalador abre em português. Para instalar em inglês:
-
-```text
-msiexec /i TCPDesk_vX_instalador_sem-runtime.msi TRANSFORMS=":1033"
-```
-
-Cada versão traz o `SHA256.txt` para conferir os arquivos. Veja [todas as versões](https://github.com/Dorflex-DD/TCPDesk-releases/releases).
-
-Este projeto tem só as versões publicadas; o código-fonte não é público.
-
-## Termos de uso
-
-Leia o arquivo [LICENSE](LICENSE) (tradução para o inglês em [LICENSE-en](LICENSE-en)). © Fabio Giacomelli. Todos os direitos reservados.
+> ⚠️ **Aviso:** aos finais de semana (sábado e domingo) o acesso público aos canais de atualização pode ficar restrito. / *Public download channels may be restricted on weekends.*
 
 ---
 
-<a id="english"></a>
+## Os 3 Visuais Integrados na Mesma Versão
 
-<p align="center">
-  <img src="imagens/en/00-banner.png" alt="TCPDesk" width="100%">
-</p>
+Um **único executável nativo** reúne os **3 visuais oficiais integrados**, com troca imediata e sem reiniciar em **Configurações → Aparência**:
 
-<p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest"><b>⬇️ Download the latest version</b></a> ·
-  <a href="#features">Features</a> ·
-  <a href="#screenshots">Screenshots</a> ·
-  <a href="#install">Install</a>
-</p>
-
-**TCPDesk brings together everything network people use every day:** SSH, Telnet, serial and RDP terminals in tabs, commands on dozens of devices at once, file transfer, protected credentials, SOCKS tunnels and network servers, organized in vaults and folders.
-
-<p align="center">
-  <img src="imagens/en/demo.gif" alt="TCPDesk in use: open a device, see the output, split the screen and switch to the dark theme" width="100%">
-</p>
+1. **Moderno (Fluent 2 / Carbon Pro — Escuro e Claro):** Mica via GPU, paleta Azul Ardósia dessaturada, barra lateral recolhível, listas densas e Paleta de Comandos `Ctrl+K`.
+2. **Padrão (Moldura clássica em degradê com 10 cores):** barra de título, barra de menus, barra de ferramentas, árvore estilo Explorer e grupos clássicos fielmente desenhados, com seleção em **10 cores de janela** (*Céu, Crepúsculo, Mar, Folha, Sol, Abóbora, Rosa, Violeta, Chocolate e Ardósia*).
+3. **Clássico (Relevo 3D cinza e cantos retos):** bordas chanfradas em relevo 3D real, barra de título em degradê azul-marinho e cantos retos sem arredondamento.
 
 <table>
-<tr>
-<td width="33%" valign="top">
-
-### 🗂️ Organized
-Vaults and folders per network, customer or site. A folder passes its credential, protocol, port and SOCKS to its devices. Search everything with **Ctrl+Shift+P**.
-
-</td>
-<td width="33%" valign="top">
-
-### ⚡ Fast
-Open the same set of terminals in one click (**Saved groups**), split the screen and type into several tabs at once (**Synced terminal**).
-
-</td>
-<td width="33%" valign="top">
-
-### 🔒 Secure
-Passwords protected by Windows, never in plain text. OTP codes inside the app. Updates over HTTPS only, with the SHA-256 checked.
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="imagens/v4/01-moderno-escuro.png" alt="TCPDesk Moderno Escuro" width="100%"><br>
+      <b>Moderno — Escuro (Fluent 2 / Carbon Pro)</b><br>
+      <sub>Mica GPU · Paleta Azul Ardósia · Painel operacional e árvore de sessões</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="imagens/v4/02-moderno-claro.png" alt="TCPDesk Moderno Claro" width="100%"><br>
+      <b>Moderno — Claro (Fluent 2 / Carbon Pro)</b><br>
+      <sub>Alto contraste · Ícones vetoriais finos · Busca instantânea <code>Ctrl+K</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="imagens/v4/03-padrao-w7.png" alt="TCPDesk Visual Padrão" width="100%"><br>
+      <b>Padrão (10 Cores de Moldura)</b><br>
+      <sub>Barra de menus + toolbar + árvore densa + botões 50/51%</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="imagens/v4/04-classico.png" alt="TCPDesk Visual Clássico" width="100%"><br>
+      <b>Clássico (Relevo 3D)</b><br>
+      <sub>Relevo 3D tradicional · Cantos retos · Seleção azul-marinho em alto contraste</sub>
+    </td>
+  </tr>
 </table>
 
-## How it works
-
-1. **Organize** — create vaults and folders and add your devices (or paste a list). A folder passes its credential, protocol, port and SOCKS to them.
-2. **Connect** — a double click opens the terminal: SSH, Telnet, serial, RDP or network console. Open several side by side or a whole saved group.
-3. **Work at scale** — run commands on many devices at once, send files in batch and keep each session's log in the device folder.
-
-## What's new
-
-[Read the latest release notes](https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest).
-
-<a id="features"></a>
-
-## Features
-
-| | |
-|---|---|
-| 🖥️ **Terminals** | SSH, Telnet, serial and RDP in tabs; split screen side by side or top and bottom; find in the output; per-session log and log history. |
-| 🚀 **Bulk Execution** | The same commands on dozens of devices at once, with each device's result on its own row; export and run history. |
-| 🧩 **Macros and login actions** | User, password, OTP and startup commands sent automatically when connecting. |
-| 📁 **Files** | SFTP, SCP, FTP, FTPS, TFTP, WebDAV, WebDAVS and S3; batch send and download to many devices. |
-| 🔑 **Credentials and OTP** | Credentials shared per folder, stored with Windows protection; two-factor codes generated in the app. |
-| 🌐 **SOCKS and proxy** | SOCKS and proxy client per folder or per device, with inheritance. |
-| 🛠️ **Local servers** | SOCKS, HTTP/HTTPS proxy, FTP, SFTP, SSH, TFTP, HTTP, SNMP and console server. |
-| ⭐ **Your way** | Favorites, recents, notes, Recycle Bin with Undo, light and dark themes, eight accent colors, interface scale. |
-| 🌎 **English and Portuguese** | Every screen in both languages, including the installer. |
-| 🔄 **Always up to date** | The app tells you about new versions and updates itself, keeping your data. |
-
-<a id="screenshots"></a>
-
-## Screenshots
-
 <p align="center">
-  <img src="imagens/en/02-lado-a-lado.png" alt="Two terminals side by side" width="100%"><br>
-  <sub>Two devices side by side, each with its own connection bar.</sub>
+  <img src="imagens/v4/05-configuracoes-3visuais.png" alt="Configurações de Aparência — troca ao vivo dos 3 visuais e 10 cores de janela" width="100%"><br>
+  <sub><b>Configurações › Aparência:</b> escolha visual ao vivo entre <b>Moderno</b>, <b>Padrão</b> e <b>Clássico</b>, grade com 10 cores de moldura, estilo de ícones e escala da interface.</sub>
 </p>
 
-| Dark theme | Bulk Execution |
-|:---:|:---:|
-| <img src="imagens/en/03-tema-escuro.png" alt="Dark theme"> | <img src="imagens/en/04-execucao-em-massa.png" alt="Bulk Execution"> |
-| **Folder properties** | **Saved groups** |
-| <img src="imagens/en/05-propriedades-da-pasta.png" alt="Folder properties"> | <img src="imagens/en/07-grupos-salvos.png" alt="Saved groups"> |
-| **Settings** | **Sessions and terminal** |
-| <img src="imagens/en/06-configuracoes.png" alt="Settings"> | <img src="imagens/en/01-principal.png" alt="Sessions and terminal"> |
+---
 
-<sub>All images use fictitious data.</sub>
+## Principais Funcionalidades
 
-<a id="install"></a>
+| Recurso / Feature | O que oferece / What it provides |
+|---|---|
+| **Terminais multi-painel (`1×1`, `1×2`, `2×2`)** | Sessões SSH (`russh` / Ed25519 / AES-256-GCM), Telnet, Serial e TCP em abas e grade dividida com envio simultâneo para todos os terminais abertos.<br><sub>*Multi-pane SSH, Telnet, Serial and TCP terminals with simultaneous broadcast bar.*</sub> |
+| **Execução em massa paralela** | Selecione dezenas de switches, roteadores e servidores do cofre e execute lotes/macros em paralelo no motor assíncrono em Rust com resultado consolidado.<br><sub>*Run scripts and macros across multiple vault targets in parallel using the Rust async engine.*</sub> |
+| **Gerenciador de arquivos SFTP / SCP** | Transferência dual-pane integrada (`Computador Local ↔ Servidor Remoto SFTP`) diretamente para o equipamento selecionado na árvore.<br><sub>*Integrated dual-pane SFTP/SCP browser per selected device.*</sub> |
+| **Cofres isolados & Busca SQLite FTS5** | Múltiplos cofres, pastas hierárquicas, credenciais protegidas por Windows DPAPI, proxies SOCKS5, macros, chaves SSH e busca instantânea com `Ctrl+K`.<br><sub>*Multi-vault inventory, Windows DPAPI credential storage, SOCKS5 proxies, macros and instant `Ctrl+K` FTS5 search.*</sub> |
+| **Servidores embutidos & Túneis SSH** | Servidores locais SFTP, SSH, FTP/FTPS, TFTP, HTTP, SOCKS5, Proxy HTTP e SNMP em Rust, além de túneis SSH `-L` / `-R` / `-D`.<br><sub>*Built-in Rust SFTP, SSH, FTP, TFTP, HTTP, SOCKS5 and SNMP servers alongside SSH port forwarding.*</sub> |
+| **Central de ferramentas de rede** | Calculadora IPv4 / VLSM, varredura TCP paralela, monitor de alcance TCP, gerador de senhas & TOTP 2FA, comparador de logs/configs, inspeção TLS e consulta SNMP.<br><sub>*IPv4/VLSM calculator, parallel TCP scanner, endpoint monitor, password/TOTP generator, diff viewer, TLS inspector and SNMP query.*</sub> |
+| **3 visuais na mesma versão** | Troca imediata em **Configurações → Aparência** entre **Moderno (Escuro/Claro)**, **Padrão** e **Clássico**, incluindo menus e diálogos 100% padronizados.<br><sub>*Live theme switching across all windows, menus and modal dialogs with zero restart.*</sub> |
 
-## Install
+---
 
-1. Download from the [latest release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/latest):
-   - **Portable (.zip)**: extract and open `TCPDesk.exe`. Nothing is written outside the app folder.
-   - **Installer (.msi)**: installs for your user only, no administrator needed. To update, install over it; your data is kept.
-2. Both require the [Microsoft .NET 11 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/11.0).
+## Galeria de Telas e Menus
 
-The installer opens in Portuguese. To install in English:
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="imagens/v4/06-terminais-2x2.png" alt="Terminais em grade 2x2 com envio simultâneo" width="100%"><br>
+      <sub><b>Terminais em grade 2×2 + envio simultâneo para todas as sessões</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="imagens/v4/07-menus-c23.png" alt="Menu de contexto do botão direito padronizado" width="100%"><br>
+      <sub><b>Menus de botão direito padronizados (atalhos de conexão, cópia, fixação e propriedades)</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="imagens/v4/08-execucao-em-massa.png" alt="Execução em massa paralela no motor Rust" width="100%"><br>
+      <sub><b>Execução em massa paralela com seleção rápida e resumo de saída</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="imagens/v4/09-sftp-dual-pane.png" alt="Gerenciador SFTP dual-pane integrado" width="100%"><br>
+      <sub><b>Gerenciador de arquivos dual-pane SFTP / SCP integrado (<code>russh-sftp</code>)</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" colspan="2" align="center">
+      <img src="imagens/v4/10-ferramentas-rust.png" alt="Calculadora IPv4 e divisão VLSM no motor Rust" width="85%"><br>
+      <sub><b>Central de Ferramentas em Rust: Calculadora IPv4 / VLSM, Varredura TCP, TOTP, Diff de Configs, TLS e SNMP</b></sub>
+    </td>
+  </tr>
+</table>
 
-```text
-msiexec /i TCPDesk_vX_instalador_sem-runtime.msi TRANSFORMS=":1033"
-```
+---
 
-Each release includes `SHA256.txt` to check the files. See [all releases](https://github.com/Dorflex-DD/TCPDesk-releases/releases).
+## Instalação, Requisitos e Segurança
 
-This project holds only the published versions; the source code is not public.
+- **Sistema:** Windows 10 ou Windows 11 (64 bits, x64).
+- **Portátil autossuficiente (Native AOT + Windows App SDK):** não requer instalação separada do runtime .NET. Basta extrair o pacote `.zip` portátil (ou usar o instalador `.msi` disponível nos lançamentos) e abrir o aplicativo.
+- **Atualizações assinadas:** cada lançamento oficial acompanha `SHA256.txt` assinado com **ECDSA P-256** (`SHA256.txt.sig`), validado pelo aplicativo antes de atualizar ou voltar à versão anterior compatível.
+- **Canais oficiais:** [GitHub Releases (`Dorflex-DD/TCPDesk-releases`)](https://github.com/Dorflex-DD/TCPDesk-releases) · [GitLab (`fabioffg/TCPDesk`)](https://gitlab.com/fabioffg/TCPDesk) · [Perfil GitHub (`Dorflex-DD`)](https://github.com/Dorflex-DD) · [Perfil GitLab (`fabioffg`)](https://gitlab.com/fabioffg)
 
-## Terms of use
+---
 
-See [LICENSE](LICENSE) (English translation in [LICENSE-en](LICENSE-en)). © Fabio Giacomelli. All rights reserved.
+## English
+
+**TCPDesk** is a self-contained **Windows 10 / 11 (x64)** network operations workstation built with **WinUI 3 + .NET 11 Native AOT**, a **native Rust engine**, and **SQLite FTS5** instant search, shipping **all three visual styles inside the same executable**:
+
+- **Modern (Dark & Light):** Windows 11 Fluent 2 / Carbon Pro with GPU Mica, desaturated slate-blue accents, and `Ctrl+K` Command Palette.
+- **Standard (`Padrão`):** Crisp desktop frame with 10 selectable window color presets, dense toolbar/menu strips, Explorer tree, and classic gradient controls.
+- **Classic (`Clássico`):** True 3D beveled `#D4D0C8` chrome, sharp `0px` corners, and navy `#0A246A` active headers/selections.
+
+No external .NET runtime is required. Updates and version rollbacks are verified with **ECDSA P-256** (`SHA256.txt.sig`).
+
+---
+
+### Uso e Licença / License & Access
+
+Aplicativo proprietário. Uso permitido somente mediante autorização por escrito do autor.
+Para solicitar acesso ou autorização, envie um e-mail para **fabio.s91@icloud.com** informando **TCPDesk** no assunto.
+
+© 2024-2026 Fabio Fernando Giacomelli. Todos os direitos reservados.
