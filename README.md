@@ -5,7 +5,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.4-0B5CAD" alt="Versão 3.1.4">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.5-0B5CAD" alt="Versão 3.1.5">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.4"><b>⬇️ Baixar a v3.1.4</b></a> ·
-  <a href="#novidades-da-v314">Novidades</a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.5"><b>⬇️ Baixar a v3.1.5</b></a> ·
+  <a href="#novidades-da-v315">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,16 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 | 🛠️ **Servidores e ferramentas** | Servidores de rede locais (SSH, SFTP, FTP, TFTP, HTTP, Socks, console e outros) e ferramentas de diagnóstico. |
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
+
+## Novidades da v3.1.5
+
+- **Busca do cofre fixado:** na barra lateral, um endereço que não está salvo mostra os botões Conectar e Salvar dentro da busca, que ganhou o ✕ Limpar.
+- **Árvore:** um clique numa sessão com terminal aberto leva ao terminal; a bolinha fica verde quando conectada e vermelha quando a conexão cai com a aba aberta; os ícones não aumentam mais ao passar o mouse.
+- **Ctrl+clique no terminal:** num IP ou no nome de um equipamento cadastrado, abre a Conexão rápida já com o protocolo, a porta, a credencial e o Socks do equipamento de onde veio.
+- **Conexão rápida e "Salvar em qual pasta?":** credencial, Socks e caminho com o nome inteiro, sem cortes; a janela da pasta pode ser esticada e lembra o tamanho.
+- **Execução em massa:** a janela Credencial para esta execução abre em todo Executar, já com a credencial do cadastro, sem mostrar nem copiar a senha.
+- **Salvar equipamento…** no menu da aba de uma conexão que não está salva, sem reconectar; **Novo › Equipamento… (Ctrl+N)** virou uma opção só.
+- **Telas mais largas:** painéis, Credenciais, Macros, Socks, Serviços, ferramentas e Monitor de IPs usam a largura com a coluna Informações ao lado; Novo cofre e Propriedades do cofre numa janela só; textos que faltavam traduzidos.
 
 ## Novidades da v3.1.4
 
@@ -78,7 +88,7 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 - **Serviços:** coluna de informações (situação, endereços para conectar, contadores e últimas conexões); as janelas dos servidores abrem também na segunda vez.
 - **Mais leve e organizado:** pasta do app arrumada (dados, logs e backups separados), notas com botão Salvar e janelas e menus abrindo mais rápido.
 
-A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.4).
+A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.5).
 
 ## Galeria
 
@@ -129,7 +139,7 @@ A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/T
 
 ## Baixar e instalar
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.4](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.4): `TCPDesk_v3.1.4_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.5](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.5): `TCPDesk_v3.1.5_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 3. **Requisitos:** Windows 10 ou 11 de 64 bits, com o componente de desktop do Windows indicado pelo app — se faltar algo, o app avisa e abre a página certa para baixar.
 4. **Atualização:** o app verifica sozinho ao abrir e atualiza com verificação digital, mantendo os seus dados. Se precisar, “Voltar para a versão anterior” fica em Arquivo › Sobre.
@@ -142,7 +152,17 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.4** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.5** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+
+### What's new in v3.1.5
+
+- **Pinned vault search:** in the sidebar, an address that is not saved shows Connect and Save buttons inside the search box, which also got a ✕ Clear button.
+- **Tree:** a single click on a session with an open terminal takes you to the terminal; the dot is green while connected and red when the connection drops with the tab open; icons no longer grow on mouse hover.
+- **Ctrl+click in the terminal:** on an IP or the name of a saved device, opens Quick Connect already with the protocol, port, credential and Socks of the device it came from.
+- **Quick Connect and "Save in which folder?":** credential, Socks and path shown in full, without cuts; the folder window can be resized and remembers its size.
+- **Bulk Execution:** the Credential for this run window opens on every Run, with the saved record's credential already chosen, never showing or copying the password.
+- **Save device…** in the tab menu of a connection that is not saved, without reconnecting; **New › Device… (Ctrl+N)** is now a single option.
+- **Wider screens:** dashboards, Credentials, Macros, Socks, Services, tools and IP Monitor use the width with the Information column beside them; New vault and Vault properties in a single window; missing translations added.
 
 ### What's new in v3.1.4
 
@@ -184,7 +204,7 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ### Download and install
 
-1. Download the **portable (.zip)** from the [v3.1.4 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.4): `TCPDesk_v3.1.4_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.5 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.5): `TCPDesk_v3.1.5_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 3. **Requirements:** Windows 10 or 11, 64-bit, with the Windows desktop component the app points to — if something is missing, the app tells you and opens the right download page.
 4. **Updates:** the app checks on its own when it opens and updates with digital verification, keeping your data.
