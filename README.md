@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="imagens/01-moderno-escuro.png" alt="TCPDesk v3.1.0 — visual Moderno escuro" width="100%">
+  <img src="imagens/01-moderno-escuro.png" alt="TCPDesk — visual Moderno escuro" width="100%">
 </p>
 
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.0-0B5CAD" alt="Versão 3.1.0">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.1-0B5CAD" alt="Versão 3.1.1">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.0"><b>⬇️ Baixar a v3.1.0</b></a> ·
-  <a href="#novidades-da-v310">Novidades</a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.1"><b>⬇️ Baixar a v3.1.1</b></a> ·
+  <a href="#novidades-da-v311">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -40,6 +40,14 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 
+## Novidades da v3.1.1
+
+- **Janelas na medida certa:** as Configurações e as Propriedades da Credencial, do Socks e dos Servidores abrem com 850 de largura, numa coluna só.
+- **Sem tremer e sem cortes:** a janela não treme mais ao ser redimensionada, a faixa de menus não entra mais cortada pela esquerda, os Atalhos de teclado aparecem sem botões cortados e, no Windows 7 Clássico, o “log:on” aparece inteiro.
+- **Árvore e Monitor de IPs:** os ícones da árvore ficam todos do mesmo tamanho e o Monitor de IPs não tem mais a faixa vazia no topo.
+- **Configurações:** o título repetido “Árvore de sessões” virou “Exibição” e a chave Ligado/Desligado segue o idioma da tela.
+- **Correção** na leitura dos nomes de pasta.
+
 ## Novidades da v3.1.0
 
 - **Propriedades de pastas e equipamentos mais simples:** 7 páginas (Geral, Aparência, Conexão, Abrir com, Terminal, Automação, Notas), a herança sempre no mesmo formato (“↑ Herdado: valor · de PASTA”) e o que é raro em “Ajustes finos”. Nada configurado se perde.
@@ -55,7 +63,7 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 - **Serviços:** coluna de informações (situação, endereços para conectar, contadores e últimas conexões); as janelas dos servidores abrem também na segunda vez.
 - **Mais leve e organizado:** pasta do app arrumada (dados, logs e backups separados), notas com botão Salvar e janelas e menus abrindo mais rápido.
 
-A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.0).
+A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.1).
 
 ## Galeria
 
@@ -106,7 +114,7 @@ A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/T
 
 ## Baixar e instalar
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.0](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.0): `TCPDesk_v3.1.0_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.1](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.1): `TCPDesk_v3.1.1_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 3. **Requisitos:** Windows 10 ou 11 de 64 bits, com o componente de desktop do Windows indicado pelo app — se faltar algo, o app avisa e abre a página certa para baixar.
 4. **Atualização:** o app verifica sozinho ao abrir e atualiza com verificação digital, mantendo os seus dados. Se precisar, “Voltar para a versão anterior” fica em Arquivo › Sobre.
@@ -119,7 +127,15 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.0** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.1** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+
+### What's new in v3.1.1
+
+- **Windows at the right size:** Settings and the Credential, Socks and Servers properties open 850 wide, in a single column.
+- **No shaking, nothing cut off:** the window no longer shakes while being resized, the menu ribbon no longer slides in cut off on the left, Keyboard shortcuts show no cut-off buttons and, in Windows 7 Classic, “log:on” is shown in full.
+- **Tree and IP Monitor:** tree icons are all the same size and the IP Monitor no longer has the empty strip at the top.
+- **Settings:** the repeated “Sessions Tree” title is now “Display” and the On/Off switch follows the screen language.
+- **Fix** when reading folder names.
 
 ### What's new in v3.1.0
 
@@ -138,7 +154,7 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ### Download and install
 
-1. Download the **portable (.zip)** from the [v3.1.0 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.0): `TCPDesk_v3.1.0_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.1 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.1): `TCPDesk_v3.1.1_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 3. **Requirements:** Windows 10 or 11, 64-bit, with the Windows desktop component the app points to — if something is missing, the app tells you and opens the right download page.
 4. **Updates:** the app checks on its own when it opens and updates with digital verification, keeping your data.
