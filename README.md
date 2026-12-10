@@ -1,226 +1,155 @@
 <p align="center">
-  <img src="imagens/pt/00-banner.png" alt="TCPDesk" width="100%">
+  <img src="imagens/01-moderno-escuro.png" alt="TCPDesk v3.1.0 — visual Moderno escuro" width="100%">
+</p>
+
+<h1 align="center">TCPDesk</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.0-0B5CAD" alt="Versão 3.1.0">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
+  <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
+  <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v1.8.12"><img src="https://img.shields.io/badge/vers%C3%A3o-v1.8.12-0B5CAD" alt="Versão"></a>
-  <img src="https://img.shields.io/badge/Windows-x64-0078D4" alt="Windows x64">
-  <img src="https://img.shields.io/badge/.NET-11-512BD4" alt=".NET 11">
-  <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-2EA44F" alt="Português e inglês">
-  <img src="https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-autom%C3%A1tica-F28C28" alt="Atualização automática">
+  <b>Estação de rede para Windows: terminais SSH, Telnet, serial e RDP em abas, execução em massa, transferência de arquivos em lote, túneis e Socks, servidores e ferramentas de rede, cofres de credenciais e 3 visuais.</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v1.8.12"><b>⬇️ Baixar a versão mais nova</b></a> ·
-  <a href="#funcionalidades">Funcionalidades</a> ·
-  <a href="#fotos">Fotos</a> ·
-  <a href="#instalar">Instalar</a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.0"><b>⬇️ Baixar a v3.1.0</b></a> ·
+  <a href="#novidades-da-v310">Novidades</a> ·
+  <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
+  <a href="#galeria">Galeria</a> ·
+  <a href="#baixar-e-instalar">Baixar e instalar</a> ·
   <a href="#english">English</a>
 </p>
 
 ---
 
-**O TCPDesk reúne num lugar só tudo o que quem cuida de rede usa no dia a dia:** terminais SSH, Telnet, serial e RDP em abas, comandos em dezenas de equipamentos ao mesmo tempo, transferência de arquivos, credenciais protegidas, túneis SOCKS e servidores de rede, organizados em cofres e pastas.
+## O que o TCPDesk faz
 
-<p align="center">
-  <img src="imagens/pt/demo.gif" alt="TCPDesk em uso: abrir um equipamento, ver a saída, dividir a tela e trocar para o tema escuro" width="100%">
-</p>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🗂️ Organizado
-Cofres e pastas por rede, cliente ou local. A pasta passa para os equipamentos a credencial, o protocolo, a porta e o SOCKS. Busca em tudo com **Ctrl+Shift+P**.
-
-</td>
-<td width="33%" valign="top">
-
-### ⚡ Rápido
-Abra o mesmo conjunto de terminais com um clique (**Grupos salvos**), divida a tela e digite em várias abas ao mesmo tempo (**Terminal sincronizado**).
-
-</td>
-<td width="33%" valign="top">
-
-### 🔒 Seguro
-Senhas protegidas pelo Windows, nunca em texto aberto. Códigos OTP no próprio app. Atualização só por HTTPS e só com o SHA-256 conferido.
-
-</td>
-</tr>
-</table>
-
-## Como funciona
-
-1. **Organize** — crie cofres e pastas e cadastre os equipamentos (ou cole uma lista). A pasta passa para eles a credencial, o protocolo, a porta e o SOCKS.
-2. **Conecte** — dois cliques abrem o terminal: SSH, Telnet, serial, RDP ou console pela rede. Abra vários lado a lado ou um grupo salvo inteiro.
-3. **Trabalhe em escala** — rode comandos em vários equipamentos de uma vez, envie arquivos em lote e tenha o log de cada sessão na pasta do equipamento.
-
-## Novidades
-
-[Ver as novidades da versão estável](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v1.8.12).
-
-## Funcionalidades
+O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 
 | | |
 |---|---|
-| 🖥️ **Terminais** | SSH, Telnet, serial e RDP em abas; tela dividida lado a lado ou em cima e embaixo; localizar na saída; log por sessão e histórico de logs. |
-| 🚀 **Execução em massa** | Os mesmos comandos em dezenas de equipamentos ao mesmo tempo, com o resultado de cada um na própria linha; exportação e histórico das execuções. |
-| 🧩 **Macros e ações ao entrar** | Usuário, senha, OTP e comandos iniciais enviados sozinhos ao conectar. |
-| 📁 **Arquivos** | SFTP, SCP, FTP, FTPS, TFTP, WebDAV, WebDAVS e S3; enviar e baixar em lote para vários equipamentos. |
-| 🔑 **Credenciais e OTP** | Credenciais compartilhadas por pasta, guardadas com a proteção do Windows; códigos de dois fatores gerados no app. |
-| 🌐 **SOCKS e proxy** | Cliente SOCKS e proxy por pasta ou por equipamento, com herança. |
-| 🛠️ **Servidores locais** | SOCKS, proxy HTTP/HTTPS, FTP, SFTP, SSH, TFTP, HTTP, SNMP e servidor de console. |
-| ⭐ **Do seu jeito** | Favoritos, recentes, notas, Lixeira com Desfazer, tema claro e escuro, oito cores de destaque, escala da interface. |
-| 🌎 **Português e inglês** | Todas as telas nos dois idiomas; o instalador também. |
-| 🔄 **Sempre atualizado** | O app avisa da versão nova e se atualiza sozinho, mantendo os seus dados. |
+| 🖥️ **Terminais em abas** | SSH, Telnet, porta serial e RDP em abas, lado a lado ou em janela separada; localizar na saída e log de cada sessão. |
+| 🚀 **Execução em massa** | Os mesmos comandos em dezenas de equipamentos ao mesmo tempo, com ok/nok, motivo da falha e a saída de cada um. |
+| 📁 **Arquivos em lote** | Enviar e baixar arquivos para vários equipamentos de uma vez, com a situação de cada linha. |
+| 🌐 **Túneis e Socks** | Socks e proxy por pasta ou por equipamento, com herança; túneis prontos para usar. |
+| 🛠️ **Servidores e ferramentas** | Servidores de rede locais (SSH, SFTP, FTP, TFTP, HTTP, Socks, console e outros) e ferramentas de diagnóstico. |
+| 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
+| 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 
-## Fotos
+## Novidades da v3.1.0
 
-<p align="center">
-  <img src="imagens/pt/02-lado-a-lado.png" alt="Dois terminais lado a lado" width="100%"><br>
-  <sub>Dois equipamentos lado a lado, cada um com a sua barra de conexão.</sub>
-</p>
+- **Propriedades de pastas e equipamentos mais simples:** 7 páginas (Geral, Aparência, Conexão, Abrir com, Terminal, Automação, Notas), a herança sempre no mesmo formato (“↑ Herdado: valor · de PASTA”) e o que é raro em “Ajustes finos”. Nada configurado se perde.
+- **Cofres com Credencial padrão e Socks padrão:** as sessões em “Herdar da pasta” usam esses padrões; o cofre fixado na barra lateral mostra a árvore completa e tem busca.
+- **Execução em massa renovada:** resultado com ok/nok e o motivo da falha em palavras simples, tempos de conexão, login e comandos, filtros em pílulas, “Saída por equipamento” com Localizar (Ctrl+F) e Copiar por equipamento, e “Comandos por equipamento” com “Executar só neste”.
+- **Credencial para esta execução:** abre ao Executar, já preenchida; com “Pedir ao executar”, usuário e senha são digitados na hora, valem só para aquela execução e nunca são gravados.
+- **Botão Limpar ▾** nas listas do Enviar em lote, do Baixar em lote e da Execução em massa: tira as linhas selecionadas, as que terminaram, as que falharam ou todas (as que estão rodando ficam).
+- **Cadastrar vários de uma vez:** entende a tabela colada da planilha (Local · Hostname · IP), cria as pastas que faltam e deixa de fora quem já existe. “Importar equipamentos…” lê uma lista .csv, .txt ou .json.
+- **Backup em dois botões:** “Fazer backup…” e “Restaurar backup…”, num arquivo .tcpbak conferido; com senha, as senhas abrem em outro computador.
+- **Atualização mais segura:** antes de trocar de versão o app guarda uma cópia conferida da versão atual, e “Voltar para a versão anterior” usa essa cópia sem baixar nada.
+- **Visual completo nas janelas:** Moderno, Windows 7 e Windows 7 Clássico aplicados em todas as janelas, com troca na hora e medidas iguais em todo o app.
+- **Terminal:** o botão direito sempre cola; colar várias linhas espera o prompt antes da linha seguinte; abrir, trocar e fechar abas sem piscar; menu simples na lista de terminais.
+- **Serviços:** coluna de informações (situação, endereços para conectar, contadores e últimas conexões); as janelas dos servidores abrem também na segunda vez.
+- **Mais leve e organizado:** pasta do app arrumada (dados, logs e backups separados), notas com botão Salvar e janelas e menus abrindo mais rápido.
 
-| Tema escuro | Execução em massa |
-|:---:|:---:|
-| <img src="imagens/pt/03-tema-escuro.png" alt="Tema escuro"> | <img src="imagens/pt/04-execucao-em-massa.png" alt="Execução em massa"> |
-| **Propriedades da pasta** | **Grupos salvos** |
-| <img src="imagens/pt/05-propriedades-da-pasta.png" alt="Propriedades da pasta"> | <img src="imagens/pt/07-grupos-salvos.png" alt="Grupos salvos"> |
-| **Configurações** | **Sessões e terminal** |
-| <img src="imagens/pt/06-configuracoes.png" alt="Configurações"> | <img src="imagens/pt/01-principal.png" alt="Sessões e terminal"> |
+A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.0).
+
+## Galeria
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="imagens/01-moderno-escuro.png" alt="Visual Moderno escuro" width="100%"><br>
+      <sub><b>Moderno · escuro</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="imagens/02-moderno-claro.png" alt="Visual Moderno claro" width="100%"><br>
+      <sub><b>Moderno · claro</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="imagens/03-windows-7.png" alt="Visual Windows 7 Normal" width="100%"><br>
+      <sub><b>Windows 7 Normal</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="imagens/04-windows-7-classico.png" alt="Visual Windows 7 Clássico" width="100%"><br>
+      <sub><b>Windows 7 Clássico</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="imagens/05-execucao-em-massa.png" alt="Execução em massa" width="100%"><br>
+      <sub><b>Execução em massa</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="imagens/06-enviar-em-lote-limpar.png" alt="Enviar em lote com o menu Limpar" width="100%"><br>
+      <sub><b>Enviar em lote, com o novo Limpar ▾</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="imagens/07-propriedades-da-pasta.png" alt="Propriedades da pasta" width="100%"><br>
+      <sub><b>Propriedades da pasta</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="imagens/08-configuracoes-aparencia.png" alt="Configurações, página Aparência" width="100%"><br>
+      <sub><b>Configurações › Aparência</b></sub>
+    </td>
+  </tr>
+</table>
 
 <sub>Todas as imagens usam dados fictícios.</sub>
 
-## Instalar
+## Baixar e instalar
 
-1. Baixe na [página da versão mais nova](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v1.8.12):
-   - **Portátil (.zip)**: extraia e abra o `TCPDesk.exe`. Nada é gravado fora da pasta do app.
-   - **Instalador (.msi)**: instala só para o seu usuário, sem administrador. Para atualizar, instale por cima; os dados continuam.
-2. Os dois precisam do [Microsoft .NET 11 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/11.0).
+1. Baixe o **portátil (.zip)** na [página da v3.1.0](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.0): `TCPDesk_v3.1.0_executavel_sem-runtime.zip`.
+2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
+3. **Requisitos:** Windows 10 ou 11 de 64 bits, com o componente de desktop do Windows indicado pelo app — se faltar algo, o app avisa e abre a página certa para baixar.
+4. **Atualização:** o app verifica sozinho ao abrir e atualiza com verificação digital, mantendo os seus dados. Se precisar, “Voltar para a versão anterior” fica em Arquivo › Sobre.
 
-O instalador abre em português. Para instalar em inglês:
-
-```text
-msiexec /i TCPDesk_vX_instalador_sem-runtime.msi TRANSFORMS=":1033"
-```
-
-Cada versão traz o `SHA256.txt` para conferir os arquivos. Veja [todas as versões](https://github.com/Dorflex-DD/TCPDesk-releases/releases).
-
-Este projeto tem só as versões publicadas; o código-fonte não é público.
-
-## Termos de uso
-
-Leia o arquivo [LICENSE](LICENSE) (tradução para o inglês em [LICENSE-en](LICENSE-en)). © Fabio Giacomelli. Todos os direitos reservados.
+Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Também no GitLab: [fabioffg/TCPDesk](https://gitlab.com/fabioffg/TCPDesk).
 
 ---
 
 <a id="english"></a>
 
-<p align="center">
-  <img src="imagens/en/00-banner.png" alt="TCPDesk" width="100%">
-</p>
+## English
 
-<p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v1.8.12"><b>⬇️ Download the latest version</b></a> ·
-  <a href="#features">Features</a> ·
-  <a href="#screenshots">Screenshots</a> ·
-  <a href="#install">Install</a>
-</p>
+**TCPDesk v3.1.0** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
-**TCPDesk brings together everything network people use every day:** SSH, Telnet, serial and RDP terminals in tabs, commands on dozens of devices at once, file transfer, protected credentials, SOCKS tunnels and network servers, organized in vaults and folders.
+### What's new in v3.1.0
 
-<p align="center">
-  <img src="imagens/en/demo.gif" alt="TCPDesk in use: open a device, see the output, split the screen and switch to the dark theme" width="100%">
-</p>
+- **Simpler folder and device Properties:** 7 pages (General, Appearance, Connection, Open with, Terminal, Automation, Notes), one inheritance format (“↑ Inherited: value · from FOLDER”) and rare options under “Fine-tuning”. Nothing already set is lost.
+- **Vaults with Default credential and Default Socks:** sessions set to “Inherit from folder” use them; a vault pinned to the sidebar shows the full tree and has its own search.
+- **Bulk execution reworked:** ok/nok results with a plain-language failure reason, connection, login and command times, pill filters, “Output per device” with Find (Ctrl+F) and per-device Copy, and “Commands per device” with “Run on this one only”.
+- **Credential for this run:** opens on Run, already filled in; with “Ask when running”, the username and password are typed on the spot, used only for that run and never saved.
+- **Clear ▾ button** in the device lists of Batch Upload, Batch Download and Bulk Execution: removes the selected, finished, failed or all rows (rows still running stay).
+- **Add several at once:** understands a table pasted from a spreadsheet (Location · Hostname · IP), creates missing folders and skips devices that already exist. “Import Devices…” reads a .csv, .txt or .json list.
+- **Backup in two buttons:** “Back up…” and “Restore backup…”, in one verified .tcpbak file; with a password, passwords open on another computer.
+- **Safer updates:** before switching versions the app keeps a verified copy of the current version, and “Go back to the previous version” uses it without downloading anything.
+- **Complete window styles:** Modern, Windows 7 and Windows 7 Classic applied to every window, switching instantly, with the same sizes across the app.
+- **Terminal:** right-click always pastes; pasting several lines waits for the prompt; opening, switching and closing tabs without flicker; a simple menu in the terminal list.
+- **Services:** an information column (status, addresses to connect, counters and latest connections); server windows also open the second time.
+- **Lighter and tidier:** organized app folder (data, logs and backups apart), notes with a Save button, and windows and menus that open faster.
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### Download and install
 
-### 🗂️ Organized
-Vaults and folders per network, customer or site. A folder passes its credential, protocol, port and SOCKS to its devices. Search everything with **Ctrl+Shift+P**.
+1. Download the **portable (.zip)** from the [v3.1.0 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.0): `TCPDesk_v3.1.0_executavel_sem-runtime.zip`.
+2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
+3. **Requirements:** Windows 10 or 11, 64-bit, with the Windows desktop component the app points to — if something is missing, the app tells you and opens the right download page.
+4. **Updates:** the app checks on its own when it opens and updates with digital verification, keeping your data.
 
-</td>
-<td width="33%" valign="top">
+Each release includes `SHA256.txt` and `SHA256.txt.sig` to check the files. Also on GitLab: [fabioffg/TCPDesk](https://gitlab.com/fabioffg/TCPDesk). All screenshots use fictitious data.
 
-### ⚡ Fast
-Open the same set of terminals in one click (**Saved groups**), split the screen and type into several tabs at once (**Synced terminal**).
+---
 
-</td>
-<td width="33%" valign="top">
+### Uso e Licença / License & Access
 
-### 🔒 Secure
-Passwords protected by Windows, never in plain text. OTP codes inside the app. Updates over HTTPS only, with the SHA-256 checked.
-
-</td>
-</tr>
-</table>
-
-## How it works
-
-1. **Organize** — create vaults and folders and add your devices (or paste a list). A folder passes its credential, protocol, port and SOCKS to them.
-2. **Connect** — a double click opens the terminal: SSH, Telnet, serial, RDP or network console. Open several side by side or a whole saved group.
-3. **Work at scale** — run commands on many devices at once, send files in batch and keep each session's log in the device folder.
-
-## What's new
-
-[Read the latest release notes](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v1.8.12).
-
-<a id="features"></a>
-
-## Features
-
-| | |
-|---|---|
-| 🖥️ **Terminals** | SSH, Telnet, serial and RDP in tabs; split screen side by side or top and bottom; find in the output; per-session log and log history. |
-| 🚀 **Bulk Execution** | The same commands on dozens of devices at once, with each device's result on its own row; export and run history. |
-| 🧩 **Macros and login actions** | User, password, OTP and startup commands sent automatically when connecting. |
-| 📁 **Files** | SFTP, SCP, FTP, FTPS, TFTP, WebDAV, WebDAVS and S3; batch send and download to many devices. |
-| 🔑 **Credentials and OTP** | Credentials shared per folder, stored with Windows protection; two-factor codes generated in the app. |
-| 🌐 **SOCKS and proxy** | SOCKS and proxy client per folder or per device, with inheritance. |
-| 🛠️ **Local servers** | SOCKS, HTTP/HTTPS proxy, FTP, SFTP, SSH, TFTP, HTTP, SNMP and console server. |
-| ⭐ **Your way** | Favorites, recents, notes, Recycle Bin with Undo, light and dark themes, eight accent colors, interface scale. |
-| 🌎 **English and Portuguese** | Every screen in both languages, including the installer. |
-| 🔄 **Always up to date** | The app tells you about new versions and updates itself, keeping your data. |
-
-<a id="screenshots"></a>
-
-## Screenshots
-
-<p align="center">
-  <img src="imagens/en/02-lado-a-lado.png" alt="Two terminals side by side" width="100%"><br>
-  <sub>Two devices side by side, each with its own connection bar.</sub>
-</p>
-
-| Dark theme | Bulk Execution |
-|:---:|:---:|
-| <img src="imagens/en/03-tema-escuro.png" alt="Dark theme"> | <img src="imagens/en/04-execucao-em-massa.png" alt="Bulk Execution"> |
-| **Folder properties** | **Saved groups** |
-| <img src="imagens/en/05-propriedades-da-pasta.png" alt="Folder properties"> | <img src="imagens/en/07-grupos-salvos.png" alt="Saved groups"> |
-| **Settings** | **Sessions and terminal** |
-| <img src="imagens/en/06-configuracoes.png" alt="Settings"> | <img src="imagens/en/01-principal.png" alt="Sessions and terminal"> |
-
-<sub>All images use fictitious data.</sub>
-
-<a id="install"></a>
-
-## Install
-
-1. Download from the [latest release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v1.8.12):
-   - **Portable (.zip)**: extract and open `TCPDesk.exe`. Nothing is written outside the app folder.
-   - **Installer (.msi)**: installs for your user only, no administrator needed. To update, install over it; your data is kept.
-2. Both require the [Microsoft .NET 11 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/11.0).
-
-The installer opens in Portuguese. To install in English:
-
-```text
-msiexec /i TCPDesk_vX_instalador_sem-runtime.msi TRANSFORMS=":1033"
-```
-
-Each release includes `SHA256.txt` to check the files. See [all releases](https://github.com/Dorflex-DD/TCPDesk-releases/releases).
-
-This project holds only the published versions; the source code is not public.
-
-## Terms of use
-
-See [LICENSE](LICENSE) (English translation in [LICENSE-en](LICENSE-en)). © Fabio Giacomelli. All rights reserved.
+Aplicativo proprietário. Uso permitido somente mediante autorização por escrito do autor.
+Para solicitar acesso ou autorização, envie um e-mail para **fabio.s91@icloud.com** informando **TCPDesk** no assunto.
+Termos completos em [LICENSE](LICENSE) (em inglês: [LICENSE-en](LICENSE-en)).
+© 2024-2026 Fabio Fernando Giacomelli. Todos os direitos reservados.
