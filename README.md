@@ -5,7 +5,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.6-0B5CAD" alt="Versão 3.1.6">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.7-0B5CAD" alt="Versão 3.1.7">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.6"><b>⬇️ Baixar a v3.1.6</b></a> ·
-  <a href="#novidades-da-v316">Novidades</a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.7"><b>⬇️ Baixar a v3.1.7</b></a> ·
+  <a href="#novidades-da-v317">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,13 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 | 🛠️ **Servidores e ferramentas** | Servidores de rede locais (SSH, SFTP, FTP, TFTP, HTTP, Socks, console e outros) e ferramentas de diagnóstico. |
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
+
+## Novidades da v3.1.7
+
+- **Busca com IP completo:** o ▶ aparece sempre. Se o endereço já é de uma sessão cadastrada (no cofre ou no Compartilhado), Enter ou ▶ abre essa sessão, sem o Salvar; se não é, aparecem ▶ Conectar e Salvar mesmo com resultados parecidos na busca.
+- **Nome com ponto** (ex.: servidor.exemplo) mostra o ▶ só quando a busca não acha resultados. Vale também para a busca do cofre fixado na barra lateral.
+- **Salvar pela busca** com endereço:porta (inclusive IPv6) grava o endereço e a porta certos; ao trocar de protocolo, Conectar e Salvar usam a mesma porta.
+- **Reconhece a sessão certa:** sessão web cadastrada com a URL inteira abre direto, e o mesmo IPv6 escrito de formas diferentes é reconhecido como a mesma sessão.
 
 ## Novidades da v3.1.6
 
@@ -96,7 +103,7 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 - **Serviços:** coluna de informações (situação, endereços para conectar, contadores e últimas conexões); as janelas dos servidores abrem também na segunda vez.
 - **Mais leve e organizado:** pasta do app arrumada (dados, logs e backups separados), notas com botão Salvar e janelas e menus abrindo mais rápido.
 
-A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.6).
+A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.7).
 
 ## Galeria
 
@@ -147,7 +154,7 @@ A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/T
 
 ## Baixar e instalar
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.6](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.6): `TCPDesk_v3.1.6_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.7](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.7): `TCPDesk_v3.1.7_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 3. **Requisitos:** Windows 10 ou 11 de 64 bits, com o componente de desktop do Windows indicado pelo app — se faltar algo, o app avisa e abre a página certa para baixar.
 4. **Atualização:** o app verifica sozinho ao abrir e atualiza com verificação digital, mantendo os seus dados. Se precisar, “Voltar para a versão anterior” fica em Arquivo › Sobre.
@@ -160,7 +167,14 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.6** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.7** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+
+### What's new in v3.1.7
+
+- **Search with a complete IP:** the ▶ always shows. If the address already belongs to a saved session (in the vault or in Shared), Enter or ▶ opens that session, without Save; if not, ▶ Connect and Save show even when the search finds similar results.
+- **A name with a dot** (e.g. server.example) shows the ▶ only when the search finds no results. This also applies to the search of the vault pinned to the sidebar.
+- **Save from the search** with address:port (IPv6 included) stores the right address and port; when switching protocol, Connect and Save use the same port.
+- **Finds the right session:** a web session saved with the full URL opens directly, and the same IPv6 address written in different ways is recognized as the same session.
 
 ### What's new in v3.1.6
 
@@ -220,7 +234,7 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ### Download and install
 
-1. Download the **portable (.zip)** from the [v3.1.6 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.6): `TCPDesk_v3.1.6_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.7 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.7): `TCPDesk_v3.1.7_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 3. **Requirements:** Windows 10 or 11, 64-bit, with the Windows desktop component the app points to — if something is missing, the app tells you and opens the right download page.
 4. **Updates:** the app checks on its own when it opens and updates with digital verification, keeping your data.
