@@ -5,7 +5,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.9-0B5CAD" alt="Versão 3.1.9">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.10-0B5CAD" alt="Versão 3.1.10">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.9"><b>⬇️ Baixar a v3.1.9</b></a> ·
-  <a href="#novidades-da-v319">Novidades</a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.10"><b>⬇️ Baixar a v3.1.10</b></a> ·
+  <a href="#novidades-da-v3110">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,16 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 | 🛠️ **Servidores e ferramentas** | Servidores de rede locais (SSH, SFTP, FTP, TFTP, HTTP, Socks, console e outros) e ferramentas de diagnóstico. |
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
+
+## Novidades da v3.1.10
+
+- **Execução com menu Opções:** "Ao mesmo tempo" (de 1 a 50), os tempos da 2ª tentativa e a paginação ajustáveis ali mesmo; o resumo não sai mais cortado.
+- **Repetir falhas:** janela nova, separada por motivo e mostrando os equipamentos de cada grupo; você escolhe o que repetir, e a credencial só é pedida para login recusado.
+- **Situação com nome e cor:** a Situação mostra o nome da falha (login recusado, sem conexão, sem resposta, incompleto, falhou) com cores por estado; o filtro passa a se chamar "falhas".
+- **Saída por equipamento:** "Localizar na saída" realça tudo o que acha, mostra a contagem (ex.: 3 de 12) e anda para o próximo e o anterior; a roda do mouse rola a tabela e a saída sob o ponteiro.
+- **Tabelas sem cortes:** as colunas de tempo (como a Total) não cortam mais o número, e clicar numa célula cortada não rola a tabela para o lado.
+- **Visual mais uniforme:** rolagem fina também no Windows 7 Normal e Clássico; botão principal azul com letra branca no tema escuro; cada bolinha de cor mostra a cor que aplica; caixa de marcar de 14 × 14 no Novo equipamento e na Conexão rápida.
+- **Mais leve:** janelas menores não tremem ao redimensionar, menus e listas abrem sem efeito de rolagem e as Configurações abrem mais rápido na primeira vez.
 
 ## Novidades da v3.1.9
 
@@ -116,7 +126,7 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 - **Serviços:** coluna de informações (situação, endereços para conectar, contadores e últimas conexões); as janelas dos servidores abrem também na segunda vez.
 - **Mais leve e organizado:** pasta do app arrumada (dados, logs e backups separados), notas com botão Salvar e janelas e menus abrindo mais rápido.
 
-A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.9).
+A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.10).
 
 ## Galeria
 
@@ -167,7 +177,7 @@ A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/T
 
 ## Baixar e instalar
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.9](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.9): `TCPDesk_v3.1.9_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.10](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.10): `TCPDesk_v3.1.10_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 3. **Requisitos:** Windows 10 ou 11 de 64 bits, com o componente de desktop do Windows indicado pelo app — se faltar algo, o app avisa e abre a página certa para baixar.
 4. **Atualização:** o app verifica sozinho ao abrir e atualiza com verificação digital, mantendo os seus dados. Se precisar, “Voltar para a versão anterior” fica em Arquivo › Sobre.
@@ -180,7 +190,17 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.9** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.10** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+
+### What's new in v3.1.10
+
+- **Execution with an Options menu:** "At the Same Time" (1 to 50), the 2nd attempt times and paging adjustable right there; the summary is no longer cut off.
+- **Retry Failed:** a new window, split by reason and showing the devices in each group; you choose what to repeat, and a credential is only asked for denied logins.
+- **Status with name and color:** the Status column shows the failure name (login denied, no connection, no response, incomplete, failed) with colors per state; the filter is now called "failures".
+- **Output per Device:** "Find" in the output highlights every match, shows the count (e.g. 3 of 12) and moves to the next and previous one; the mouse wheel scrolls the table and the output under the pointer.
+- **Tables without cuts:** time columns (such as Total) no longer cut off the number, and clicking a cut-off cell no longer scrolls the table sideways.
+- **More consistent look:** thin scrolling also in Windows 7 Normal and Classic; blue main button with white text in the dark theme; each color dot shows the color it applies; 14 × 14 check box in New Device and Quick Connect.
+- **Lighter:** smaller windows no longer flicker when resized, menus and lists open without a scrolling effect, and Settings open faster the first time.
 
 ### What's new in v3.1.9
 
@@ -260,7 +280,7 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ### Download and install
 
-1. Download the **portable (.zip)** from the [v3.1.9 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.9): `TCPDesk_v3.1.9_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.10 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.10): `TCPDesk_v3.1.10_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 3. **Requirements:** Windows 10 or 11, 64-bit, with the Windows desktop component the app points to — if something is missing, the app tells you and opens the right download page.
 4. **Updates:** the app checks on its own when it opens and updates with digital verification, keeping your data.
