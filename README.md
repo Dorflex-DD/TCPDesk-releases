@@ -5,7 +5,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.7-0B5CAD" alt="Versão 3.1.7">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.8-0B5CAD" alt="Versão 3.1.8">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.7"><b>⬇️ Baixar a v3.1.7</b></a> ·
-  <a href="#novidades-da-v317">Novidades</a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.8"><b>⬇️ Baixar a v3.1.8</b></a> ·
+  <a href="#novidades-da-v318">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,13 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 | 🛠️ **Servidores e ferramentas** | Servidores de rede locais (SSH, SFTP, FTP, TFTP, HTTP, Socks, console e outros) e ferramentas de diagnóstico. |
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
+
+## Novidades da v3.1.8
+
+- **Atualização mais segura:** antes de atualizar, o app guarda uma cópia dos seus dados num arquivo zip na pasta backups; se a cópia falhar, a atualização não acontece.
+- **Versão anterior num zip só:** a versão anterior fica guardada num único arquivo zip, também para quem atualiza a partir das versões 1.x.
+- **Voltar com conferência:** Voltar para a versão anterior confere a assinatura do autor antes de trocar os arquivos, e a cópia dos dados que ele faz também vai para um zip.
+- **Pasta limpa:** depois de atualizar ou voltar, não ficam arquivos de controle soltos nem pastas vazias.
 
 ## Novidades da v3.1.7
 
@@ -103,7 +110,7 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 - **Serviços:** coluna de informações (situação, endereços para conectar, contadores e últimas conexões); as janelas dos servidores abrem também na segunda vez.
 - **Mais leve e organizado:** pasta do app arrumada (dados, logs e backups separados), notas com botão Salvar e janelas e menus abrindo mais rápido.
 
-A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.7).
+A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.8).
 
 ## Galeria
 
@@ -154,7 +161,7 @@ A lista completa está em [Novidades da versão](https://github.com/Dorflex-DD/T
 
 ## Baixar e instalar
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.7](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.7): `TCPDesk_v3.1.7_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.8](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.8): `TCPDesk_v3.1.8_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 3. **Requisitos:** Windows 10 ou 11 de 64 bits, com o componente de desktop do Windows indicado pelo app — se faltar algo, o app avisa e abre a página certa para baixar.
 4. **Atualização:** o app verifica sozinho ao abrir e atualiza com verificação digital, mantendo os seus dados. Se precisar, “Voltar para a versão anterior” fica em Arquivo › Sobre.
@@ -167,7 +174,14 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.7** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.8** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+
+### What's new in v3.1.8
+
+- **Safer updates:** before updating, the app saves a copy of your data in a zip file in the backups folder; if the copy fails, the update does not happen.
+- **Previous version in a single zip:** the previous version is kept in a single zip file, also when updating from 1.x versions.
+- **Checked go back:** Go back to the previous version checks the author signature before replacing the files, and the data copy it makes is also saved in a zip file.
+- **Clean folder:** after updating or going back, no loose control files or empty folders are left behind.
 
 ### What's new in v3.1.7
 
@@ -234,7 +248,7 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ### Download and install
 
-1. Download the **portable (.zip)** from the [v3.1.7 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.7): `TCPDesk_v3.1.7_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.8 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.8): `TCPDesk_v3.1.8_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 3. **Requirements:** Windows 10 or 11, 64-bit, with the Windows desktop component the app points to — if something is missing, the app tells you and opens the right download page.
 4. **Updates:** the app checks on its own when it opens and updates with digital verification, keeping your data.
