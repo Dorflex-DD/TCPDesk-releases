@@ -48,6 +48,18 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 - Corrigimos a limpeza das cópias do banco com o programa aberto. O TCPDesk mantém as dez mais recentes e preserva as cópias especiais de segurança.
 - Agora é possível restaurar a cópia mais antiga mesmo quando a pasta já atingiu o limite.
 
+## Novidades da v3.1.13
+
+Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
+
+- **Arrastar com o mouse em quase todo o app:** sessões entre grupos e pastas, Favoritos, Macros, a lista da Execução, credenciais e SOCKS, abas de terminal e arquivos baixados do equipamento; Ctrl+Z ou Desfazer voltam o último passo.
+- **Repetidor de comando** (Ferramentas › Repetidor): repete um comando de consulta nas sessões SSH escolhidas e mostra o que mudou entre as leituras, com aviso; relatório em PDF, HTML, CSV ou Markdown.
+- **Modelos de comando com variáveis**, preenchidos para cada equipamento, com prévia e "Enviar para a Execução".
+- **Sessões:** filtro Todas · Erros · Em uso, com o motivo curto de cada erro; pontos vermelho e verde mostram erro e conexão também nas pastas; Inspetor ao lado na Execução e no Terminal.
+- **Visual num padrão só:** tabelas com linhas de 22, abas mais compactas no Moderno, barra de título de 28 em todas as janelas e botão principal colorido.
+- **"Limpar ▾" com Desfazer** nas ferramentas de rede, no Histórico e nos Recentes; botão desligado explica o motivo na dica.
+- **Atualização com etapas e porcentagem;** ao abrir, as cópias .bak antigas vão para backups\anteriores.
+
 ## Novidades da v3.1.11
 
 - **Execução › Opções com tudo:** todos os ajustes da rodada ficam no próprio menu; sai a janela "Ajustes da rodada", que repetia o menu.
@@ -213,6 +225,18 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 - We updated the Quick Connect buttons, title bar and keyboard focus indicators.
 - Fixed backup cleanup while the app is open. TCPDesk keeps the ten most recent database backups and preserves special safety copies.
 - You can now restore the oldest backup even when the folder has reached its limit.
+
+### What's new in v3.1.13
+
+Also includes the changes from 3.1.12, which was never published.
+
+- **Drag with the mouse almost everywhere:** sessions between groups and folders, Favorites, Macros, the Execution list, credentials and SOCKS, terminal tabs and files downloaded from the device; Ctrl+Z or Undo reverts the last step.
+- **Command repeater** (Tools › Repeater): repeats a read-only command on the chosen SSH sessions and shows what changed between readings, with an alert; report as PDF, HTML, CSV or Markdown.
+- **Command templates with variables**, filled in for each device, with a preview and "Send to Execution".
+- **Sessions:** All · Errors · In use filter, with the short reason for each error; red and green dots show errors and connections on folders too; side Inspector in Execution and Terminal.
+- **One visual pattern:** tables with 22-high rows, more compact tabs in Modern, a 28-high title bar in every window and a colored main button.
+- **"Clear ▾" with Undo** in the network tools, History and Recent; a disabled button explains why in its tooltip.
+- **Update with steps and percentage;** on startup, old .bak copies move to backups\anteriores.
 
 ### What's new in v3.1.11
 
