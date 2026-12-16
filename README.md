@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="imagens/01-moderno-escuro.png" alt="TCPDesk — visual Moderno escuro" width="100%">
-</p>
-
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
@@ -12,11 +8,12 @@
 </p>
 
 <p align="center">
-  <b>Estação de rede para Windows: terminais SSH, Telnet, serial e RDP em abas, execução em massa, transferência de arquivos em lote, túneis e Socks, servidores e ferramentas de rede, cofres de credenciais e 3 visuais.</b>
+  <b>Gerencie sessões SSH, Telnet, serial e RDP no Windows. Execute comandos e transfira arquivos em lote.</b>
 </p>
 
 <p align="center">
   <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.30/TCPDesk_v3.1.30_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.30 (.zip)</b></a> ·
+  <a href="#como-atualizar">Como atualizar</a> ·
   <a href="#novidades-da-v3130">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
@@ -26,9 +23,11 @@
 
 ---
 
-## O que o TCPDesk faz
+<p align="center">
+  <img src="imagens/01-moderno-escuro.png" alt="TCPDesk — visual Moderno escuro" width="100%">
+</p>
 
-O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
+## O que o TCPDesk faz
 
 | | |
 |---|---|
@@ -299,10 +298,20 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 ## Baixar e instalar
 
+Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
+
 1. Baixe o **portátil (.zip)** na [página da v3.1.30](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.30): `TCPDesk_v3.1.30_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
-3. **Requisitos:** Windows 10 ou 11 de 64 bits, com o componente de desktop do Windows indicado pelo app — se faltar algo, o app avisa e abre a página certa para baixar.
-4. Para **atualizar**, salve o trabalho e clique em **Baixar e instalar**. O TCPDesk reinicia ao concluir. Para voltar à versão anterior, acesse **Arquivo › Sobre** e confirme o retorno.
+
+## Como atualizar
+
+1. Salve o trabalho e abra **Ajuda › Verificar atualização**.
+2. Em **Configurações › Geral › Atualizações**, clique em **Verificar atualização**.
+3. Se houver uma versão nova, clique em **Baixar e instalar**. O TCPDesk verifica o pacote, faz uma cópia de segurança e reinicia.
+
+**Os botões não apareceram?** Na v3.1.30, abra **Backup** e volte para **Atualizações** para exibir os botões novamente.
+
+Para retornar à versão anterior, acesse **Arquivo › Sobre** e confirme o retorno.
 
 Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Também no GitLab: [fabioffg/TCPDesk](https://gitlab.com/fabioffg/TCPDesk).
 
@@ -525,10 +534,18 @@ Also includes the changes from 3.1.12, which was never published.
 
 ### Download and install
 
+TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
+
 1. Download the **portable (.zip)** from the [v3.1.30 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.30): `TCPDesk_v3.1.30_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
-3. **Requirements:** Windows 10 or 11, 64-bit, with the Windows desktop component the app points to — if something is missing, the app tells you and opens the right download page.
-4. To **update**, save your work and click **Download and Install**. TCPDesk restarts when the update finishes. Rolling back still requires confirmation.
+
+### How to update
+
+1. Save your work and open **Help › Check for Updates**.
+2. In **Settings › General › Updates**, click **Check for Updates**.
+3. If an update is available, click **Download and Install**. TCPDesk verifies the package, backs up your data and restarts.
+
+**Missing buttons?** In v3.1.30, open **Backup** and switch back to **Updates** to display the buttons again.
 
 Each release includes `SHA256.txt` and `SHA256.txt.sig` to check the files. Also on GitLab: [fabioffg/TCPDesk](https://gitlab.com/fabioffg/TCPDesk). All screenshots use fictitious data.
 
