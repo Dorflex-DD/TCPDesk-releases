@@ -5,7 +5,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.28-0B5CAD" alt="Versão 3.1.28">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.29-0B5CAD" alt="Versão 3.1.29">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.28/TCPDesk_v3.1.28_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.28 (.zip)</b></a> ·
-  <a href="#novidades-da-v3128">Novidades</a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.29/TCPDesk_v3.1.29_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.29 (.zip)</b></a> ·
+  <a href="#novidades-da-v3129">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -41,13 +41,19 @@ O TCPDesk reúne num lugar só o que quem cuida de rede usa no dia a dia:
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
 
+## Novidades da v3.1.29
+
+Clique em **Baixar e instalar** no aviso ou nas Configurações para acompanhar o progresso. Você pode cancelar durante o download. O TCPDesk verifica o pacote e o backup antes de instalar e reiniciar.
+
+**Quem vem da v3.1.28 ou de uma versão anterior** ainda verá a confirmação antiga ao instalar a v3.1.29. O clique único vale para as próximas atualizações.
+
+<details>
+<summary>Versões anteriores</summary>
+
 ## Novidades da v3.1.28
 
 - Ao abrir, o TCPDesk remove pastas temporárias de execução e de retorno de versão que ficavam para trás como somente leitura. A limpeza preserva execuções ativas, dados e backups.
 - Os filtros de Enviar e Baixar em lote ficam alinhados aos campos. Ajustamos também a escala dos controles no seletor de ícones, em Abrir vários e no Cliente SNMP.
-
-<details>
-<summary>Versões anteriores</summary>
 
 ## Novidades da v3.1.27
 
@@ -237,7 +243,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.28](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.28).
+[Ver a publicação da v3.1.29](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.29).
 
 ## Galeria
 
@@ -288,10 +294,10 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 ## Baixar e instalar
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.28](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.28): `TCPDesk_v3.1.28_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.29](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.29): `TCPDesk_v3.1.29_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 3. **Requisitos:** Windows 10 ou 11 de 64 bits, com o componente de desktop do Windows indicado pelo app — se faltar algo, o app avisa e abre a página certa para baixar.
-4. **Atualização:** o app verifica sozinho ao abrir e atualiza com verificação digital, mantendo os seus dados. Se precisar, “Voltar para a versão anterior” fica em Arquivo › Sobre.
+4. Para **atualizar**, salve o trabalho e clique em **Baixar e instalar**. O TCPDesk reinicia ao concluir. Para voltar à versão anterior, acesse **Arquivo › Sobre** e confirme o retorno.
 
 Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Também no GitLab: [fabioffg/TCPDesk](https://gitlab.com/fabioffg/TCPDesk).
 
@@ -301,17 +307,23 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.28** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.29** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 13 optional services under **Services › Configure services**. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.29
+
+Click **Download and Install** in the notification or Settings to see progress immediately. You can cancel during the download. TCPDesk verifies the package and backup before installing and restarting.
+
+**Upgrading from v3.1.28 or earlier?** The old confirmation still appears when installing v3.1.29. One-click updates start with your next upgrade.
+
+<details>
+<summary>Previous releases</summary>
 
 ### What's new in v3.1.28
 
 - Startup cleanup now removes leftover read-only execution and rollback folders while preserving active sessions, data and backups.
 - Batch upload and download filters align with the other controls. The icon picker, Open multiple and SNMP client buttons follow the interface scale.
-
-<details>
-<summary>Previous releases</summary>
 
 ### What's new in v3.1.27
 
@@ -503,10 +515,10 @@ Also includes the changes from 3.1.12, which was never published.
 
 ### Download and install
 
-1. Download the **portable (.zip)** from the [v3.1.28 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.28): `TCPDesk_v3.1.28_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.29 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.29): `TCPDesk_v3.1.29_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 3. **Requirements:** Windows 10 or 11, 64-bit, with the Windows desktop component the app points to — if something is missing, the app tells you and opens the right download page.
-4. **Updates:** the app checks on its own when it opens and updates with digital verification, keeping your data.
+4. To **update**, save your work and click **Download and Install**. TCPDesk restarts when the update finishes. Rolling back still requires confirmation.
 
 Each release includes `SHA256.txt` and `SHA256.txt.sig` to check the files. Also on GitLab: [fabioffg/TCPDesk](https://gitlab.com/fabioffg/TCPDesk). All screenshots use fictitious data.
 
