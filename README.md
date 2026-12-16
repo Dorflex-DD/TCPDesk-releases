@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.30-0B5CAD" alt="Versão 3.1.30">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.31-0B5CAD" alt="Versão 3.1.31">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.30/TCPDesk_v3.1.30_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.30 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.31/TCPDesk_v3.1.31_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.31 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v3130">Novidades</a> ·
+  <a href="#novidades-da-v3131">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -40,13 +40,17 @@
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
 
+## Novidades da v3.1.31
+
+- Em Configurações › Geral › Atualizações, os botões para verificar a atualização e voltar à versão anterior aparecem já na primeira abertura. Você não precisa mais mudar de seção para vê-los.
+
+<details>
+<summary>Versões anteriores</summary>
+
 ## Novidades da v3.1.30
 
 - O botão de Ações agora aparece ao selecionar um equipamento, uma pasta ou um cofre. Ele fica oculto nas boas-vindas e nos resumos sem Ações.
 - Em Backup, a chave e o seletor de cópias acompanham o alinhamento dos botões. Em Serviços, a faixa mostra a verificação da assinatura e as quantidades sem exibir o nome do arquivo.
-
-<details>
-<summary>Versões anteriores</summary>
 
 ## Novidades da v3.1.29
 
@@ -247,7 +251,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.30](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.30).
+[Ver a publicação da v3.1.31](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.31).
 
 ## Galeria
 
@@ -300,7 +304,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.30](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.30): `TCPDesk_v3.1.30_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.31](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.31): `TCPDesk_v3.1.31_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -308,8 +312,6 @@ Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 1. Salve o trabalho e abra **Ajuda › Verificar atualização**.
 2. Em **Configurações › Geral › Atualizações**, clique em **Verificar atualização**.
 3. Se houver uma versão nova, clique em **Baixar e instalar**. O TCPDesk verifica o pacote, faz uma cópia de segurança e reinicia.
-
-**Os botões não apareceram?** Na v3.1.30, abra **Backup** e volte para **Atualizações** para exibir os botões novamente.
 
 Para retornar à versão anterior, acesse **Arquivo › Sobre** e confirme o retorno.
 
@@ -321,17 +323,21 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.30** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.31** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 13 optional services under **Services › Configure services**. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.31
+
+- In Settings › General › Updates, the buttons to check for updates and roll back to the previous version now appear as soon as you open the page. You no longer need to switch sections to see them.
+
+<details>
+<summary>Previous releases</summary>
 
 ### What's new in v3.1.30
 
 - The Actions toggle now appears for devices, folders and vaults. It stays hidden on the welcome screen and on summaries without Actions.
 - In Backup, the switch and retention selector align with the buttons. Services shows signature status and counts without the package filename.
-
-<details>
-<summary>Previous releases</summary>
 
 ### What's new in v3.1.29
 
@@ -536,7 +542,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.30 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.30): `TCPDesk_v3.1.30_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.31 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.31): `TCPDesk_v3.1.31_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
@@ -544,8 +550,6 @@ TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 1. Save your work and open **Help › Check for Updates**.
 2. In **Settings › General › Updates**, click **Check for Updates**.
 3. If an update is available, click **Download and Install**. TCPDesk verifies the package, backs up your data and restarts.
-
-**Missing buttons?** In v3.1.30, open **Backup** and switch back to **Updates** to display the buttons again.
 
 Each release includes `SHA256.txt` and `SHA256.txt.sig` to check the files. Also on GitLab: [fabioffg/TCPDesk](https://gitlab.com/fabioffg/TCPDesk). All screenshots use fictitious data.
 
