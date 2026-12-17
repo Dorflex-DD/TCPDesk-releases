@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.33-0B5CAD" alt="Versão 3.1.33">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.34-0B5CAD" alt="Versão 3.1.34">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.33/TCPDesk_v3.1.33_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.33 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.34/TCPDesk_v3.1.34_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.34 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
   <a href="#novidades-da-v3133">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
@@ -40,15 +40,23 @@
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
 
+## Novidades da v3.1.34
+
+- Em Comparar logs, escolha cliente ou cofre, equipamento e data em cada lado. Veja as linhas numeradas e coloridas, filtre as diferenças ou salte para a próxima.
+- Novas conexões avulsas gravam em “sem cofre” por equipamento. Em “coletas em massa”, cada execução tem uma pasta com data e hora. Os arquivos antigos continuam no lugar.
+- Salve um grupo pelo menu de terminais sem grupo. Uma linha fina separa os itens selecionados na árvore. Ajustamos botões, campos e títulos em escalas menores.
+- A proteção contra inatividade passa a enviar um caractere nulo por minuto por padrão, inclusive ao atualizar. Você pode desativá-la em Configurações › Sessões › Terminal. Intervalos personalizados são preservados.
+- Reduzimos a espera entre comandos em massa e atualizamos bibliotecas de conexão e transferência.
+
+<details>
+<summary>Versões anteriores</summary>
+
 ## Novidades da v3.1.33
 
 - Em Configurações › Aparência, compare os três estilos de janela pelas miniaturas. Se cancelar, o estilo anterior volta.
 - Em janelas estreitas, a navegação de Serviços passa para o topo e mantém a busca e a página abertas. No Inventário e no Cliente SNMP, o botão de seleção passa para baixo do campo quando falta espaço.
 - Na Execução em massa, os títulos das colunas ficam alinhados com os equipamentos. Ajustamos também botões e campos nas janelas de ferramentas, transferências e credenciais.
 - Os novos perfis usam escala de 100%. Quem já escolheu outra escala mantém a preferência.
-
-<details>
-<summary>Versões anteriores</summary>
 
 ## Novidades da v3.1.32
 
@@ -263,7 +271,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.33](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.33).
+[Ver a publicação da v3.1.34](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.34).
 
 ## Galeria
 
@@ -316,7 +324,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.33](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.33): `TCPDesk_v3.1.33_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.34](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.34): `TCPDesk_v3.1.34_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -335,9 +343,20 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.33** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.34** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 13 optional services under **Services › Configure services**. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.34
+
+- In Compare logs, choose a client or vault, device and date on each side. See numbered, color-coded lines, filter differences or jump to the next change.
+- New standalone sessions save logs by device under “sem cofre”. Each batch run gets a dated folder under “coletas em massa”. Existing logs stay in place.
+- Save a group from the ungrouped terminals menu. A fine line separates selected tree items. Buttons, fields and headings fit better at smaller scales.
+- Idle protection now sends a null character every minute by default, including after updating. Turn it off under Settings › Sessions › Terminal. Custom intervals are preserved.
+- We reduced the delay between batch commands and updated connection and transfer libraries.
+
+<details>
+<summary>Previous releases</summary>
 
 ### What's new in v3.1.33
 
@@ -345,9 +364,6 @@ Choose from 13 optional services under **Services › Configure services**. In *
 - In narrow windows, Services moves navigation to the top and keeps your search and current page. In Inventory and the SNMP client, the selection button moves below the field when space is tight.
 - In bulk execution, column headers line up with the device rows. Buttons and fields also fit better in tools, file transfers and credential windows.
 - New profiles start at 100% scale. Existing profiles keep their selected scale.
-
-<details>
-<summary>Previous releases</summary>
 
 ### What's new in v3.1.32
 
@@ -566,7 +582,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.33 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.33): `TCPDesk_v3.1.33_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.34 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.34): `TCPDesk_v3.1.34_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
