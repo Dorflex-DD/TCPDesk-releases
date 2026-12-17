@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.44-0B5CAD" alt="Versão 3.1.44">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.45-0B5CAD" alt="Versão 3.1.45">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.44/TCPDesk_v3.1.44_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.44 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.45/TCPDesk_v3.1.45_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.45 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v3144">Novidades</a> ·
+  <a href="#novidades-da-v3145">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -40,14 +40,20 @@
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
 
+## Novidades da v3.1.45
+
+- O TCPDesk procura atualizações primeiro no GitHub. Se o site demorar, falhar ou não indicar uma versão nova, o app consulta também o GitLab.
+- Se a conexão falhar durante o download ou ficar 30 segundos sem receber dados, o TCPDesk tenta o outro site e confere novamente a assinatura e o conteúdo do pacote.
+- Se nenhum dos sites responder com uma versão válida, o diagnóstico registra as duas tentativas, inclusive quando o tempo de espera termina.
+
+<details>
+<summary>Versões anteriores</summary>
+
 ## Novidades da v3.1.44
 
 - Ao abrir o TCPDesk, os painéis Favoritos, Recentes, Sessões abertas e Grupos salvos são carregados quando você os acessa.
 - Terminais SSH ociosos usam menos recursos. Na execução em massa, o TCPDesk detecta a chegada do prompt e as pausas de paginação sem deixar de conferir o fim de cada resposta.
 - O servidor SFTP usa menos memória ao transferir arquivos. Nos envios individuais e em lote, o TCPDesk confirma o tamanho do arquivo com uma consulta a menos.
-
-<details>
-<summary>Versões anteriores</summary>
 
 ## Novidades da v3.1.43
 
@@ -339,7 +345,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.44](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.44).
+[Ver a publicação da v3.1.45](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.45).
 
 ## Galeria
 
@@ -392,7 +398,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.44](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.44): `TCPDesk_v3.1.44_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.45](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.45): `TCPDesk_v3.1.45_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -411,18 +417,24 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.44** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.45** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 12 services and 11 tools in **Settings › General › Services and tools**. Both tabs stay visible even when nothing is installed. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.45
+
+- TCPDesk checks GitHub for updates first. If the site is slow, fails or reports no newer version, the app also checks GitLab.
+- If the connection fails or no data arrives for 30 seconds during a download, TCPDesk tries the other site and verifies the signature and package contents again.
+- If neither site returns a valid version, the diagnostic log records both attempts, including timeouts.
+
+<details>
+<summary>Previous releases</summary>
 
 ### What's new in v3.1.44
 
 - When TCPDesk starts, it loads Favorites, Recent, Open Sessions and Saved Groups only when you open those panels.
 - Idle SSH terminals use fewer resources. Batch execution detects prompts and pagination pauses as they arrive and still checks that each response is complete.
 - The SFTP server uses less memory during file transfers. For individual and batch uploads, TCPDesk verifies the file size with one fewer request.
-
-<details>
-<summary>Previous releases</summary>
 
 ### What's new in v3.1.43
 
@@ -718,7 +730,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.44 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.44): `TCPDesk_v3.1.44_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.45 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.45): `TCPDesk_v3.1.45_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
