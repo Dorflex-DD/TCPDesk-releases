@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.60-0B5CAD" alt="Versão 3.1.60">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.61-0B5CAD" alt="Versão 3.1.61">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.60/TCPDesk_v3.1.60_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.60 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.61/TCPDesk_v3.1.61_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.61 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v3160">Novidades</a> ·
+  <a href="#novidades-da-v3161">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,16 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.61
+
+- As duas fileiras de abas agora têm a mesma altura. Um leve relevo e uma linha colorida no topo identificam a aba selecionada em cada fileira.
+- A barra de ferramentas ficou mais compacta. Na escala de 125%, ela passou de 125 para 105 px e liberou mais espaço para o terminal.
+- Nos Logs, escolha o dia e depois o horário. Abra um arquivo .log, .txt ou .gz de qualquer lado para comparar com o histórico.
+- Os logs usam cores para comandos, avisos, erros e sucessos. Em comparações grandes, a janela prepara os dados em segundo plano e desenha apenas as linhas visíveis.
+- O Diagnóstico mantém os resultados e campos de cada consulta enquanto a janela estiver aberta. Há novas consultas, opções de Debug no FortiGate e botões separados para copiar comandos e saídas.
+- O Repetidor cresce e encolhe com a lista de comandos. O botão Modelos saiu dessa janela e as opções de repetição e avanço de páginas saíram do menu de contexto do terminal.
+- Corrigida a repetição de consultas de ajuda que terminam em ? quando o equipamento apaga a linha sem redesenhar o prompt.
 
 ## Novidades da v3.1.60
 
@@ -429,7 +439,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.60](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.60).
+[Ver a publicação da v3.1.61](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.61).
 
 ## Galeria
 
@@ -482,7 +492,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.60](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.60): `TCPDesk_v3.1.60_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.61](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.61): `TCPDesk_v3.1.61_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -501,9 +511,19 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.60** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.61** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 12 services and 11 tools in **Settings › General › Services and tools**. Both tabs stay visible even when nothing is installed. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.61
+
+- Both tab rows now have the same height. A subtle shadow and a colored line along the top mark the selected tab in each row.
+- The toolbar is more compact. At 125% scaling, its height dropped from 125 to 105 px, leaving more room for the terminal.
+- In Logs, choose a day and then a time. Open a .log, .txt or .gz file on either side to compare it with your history.
+- Logs use colors for commands, warnings, errors and successes. Large comparisons run in the background and render only visible lines.
+- Diagnostics keeps each query's results and fields while the window is open. New queries, FortiGate debug options and separate buttons for copying commands and output are available.
+- The command repeater grows and shrinks with the command list. The Templates button has been removed from this window and the repeat and automatic paging options have been removed from the terminal context menu.
+- Help queries ending in ? now repeat when the device clears the line without redrawing the prompt.
 
 ### What's new in v3.1.60
 
@@ -898,7 +918,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.60 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.60): `TCPDesk_v3.1.60_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.61 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.61): `TCPDesk_v3.1.61_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
