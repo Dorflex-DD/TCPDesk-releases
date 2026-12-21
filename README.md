@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.62-0B5CAD" alt="Versão 3.1.62">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.63-0B5CAD" alt="Versão 3.1.63">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.62/TCPDesk_v3.1.62_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.62 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.63/TCPDesk_v3.1.63_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.63 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v3162">Novidades</a> ·
+  <a href="#novidades-da-v3163">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,14 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.63
+
+- Logs e Comparar logs usam as cores do terminal para comandos, números, endereços IP e outros valores. As diferenças continuam destacadas.
+- A rolagem ficou mais rápida em arquivos grandes. Comparar logs lê arquivos e prepara comparações grandes em segundo plano.
+- Em Comparar logs, escolha Log individual, o dia e o horário ou Dia inteiro. Copiar tudo e Salvar log usam o conteúdo completo de cada lado, mesmo com Só diferenças ligado.
+- Em Logs, Salvar log grava o conteúdo completo. Ao salvar o dia inteiro, uma linha selecionada já não deixa o arquivo vazio.
+- Na execução em massa, cada sessão tem até 10 segundos para conectar e chegar ao primeiro prompt. SSH e Telnet dividem o prazo no modo AUTO. A falha libera a vaga sem nova tentativa automática. Os comandos mantêm seus próprios tempos de espera.
 
 ## Novidades da v3.1.62
 
@@ -446,7 +454,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.62](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.62).
+[Ver a publicação da v3.1.63](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.63).
 
 ## Galeria
 
@@ -499,7 +507,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.62](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.62): `TCPDesk_v3.1.62_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.63](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.63): `TCPDesk_v3.1.63_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -518,9 +526,17 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.62** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.63** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 12 services and 11 tools in **Settings › General › Services and tools**. Both tabs stay visible even when nothing is installed. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.63
+
+- Logs and Compare logs use terminal colors for commands, numbers, IP addresses and other values. Differences remain highlighted.
+- Large logs scroll faster. Compare logs reads files and prepares large comparisons in the background.
+- In Compare logs, choose Single log, a date and a time or Full day. Copy all and Save log use the full contents of each side even when only differences are shown.
+- In Logs, Save log writes the full contents. Selecting a blank line no longer produces an empty file when saving a full day.
+- In batch runs, each session has up to 10 seconds to connect and reach the first prompt. SSH and Telnet share this limit in AUTO mode. A failure frees the slot without an automatic retry. Commands keep their own timeouts.
 
 ### What's new in v3.1.62
 
@@ -932,7 +948,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.62 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.62): `TCPDesk_v3.1.62_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.63 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.63): `TCPDesk_v3.1.63_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
