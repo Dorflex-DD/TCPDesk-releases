@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.72-0B5CAD" alt="Versão 3.1.72">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.73-0B5CAD" alt="Versão 3.1.73">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.72/TCPDesk_v3.1.72_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.72 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.73/TCPDesk_v3.1.73_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.73 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
   <a href="#novidades-da-v3170">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
@@ -39,6 +39,13 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.73
+
+- Na Execução em massa, Limpar resultado, Limpar tudo e a remoção de linhas retiram os avisos correspondentes do contador Erros. Falhas do terminal e do Monitor de IPs continuam visíveis.
+- Se o filtro Erros estiver aberto e a limpeza retirar o último aviso, a lista volta para Todas.
+- A colagem no terminal continua quando o switch encurta o nome ao entrar no modo de configuração e volta ao nome completo ao sair.
+- Em blocos com consultas, o modo Rápido reduz a pausa entre comandos e aguarda o prompt antes de avançar.
 
 ## Novidades da v3.1.72
 
@@ -513,7 +520,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.72](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.72).
+[Ver a publicação da v3.1.73](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.73).
 
 ## Galeria
 
@@ -566,7 +573,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.72](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.72): `TCPDesk_v3.1.72_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.73](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.73): `TCPDesk_v3.1.73_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -585,9 +592,16 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.72** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.73** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 12 services and 11 tools in **Settings › General › Services and tools**. Both tabs stay visible even when nothing is installed. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.73
+
+- In Bulk execution, clearing results, clearing everything or removing rows clears the corresponding alerts from the Errors counter. Terminal and IP Monitor failures remain visible.
+- If the Errors filter is open and the last alert is cleared, the list returns to All.
+- Terminal paste continues when the switch shortens its name in configuration mode and restores its full name on exit.
+- For blocks containing queries, Fast mode reduces the pause between commands while still waiting for the prompt.
 
 ### What's new in v3.1.72
 
@@ -1066,7 +1080,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.72 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.72): `TCPDesk_v3.1.72_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.73 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.73): `TCPDesk_v3.1.73_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
