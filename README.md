@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.69-0B5CAD" alt="Versão 3.1.69">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.70-0B5CAD" alt="Versão 3.1.70">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.69/TCPDesk_v3.1.69_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.69 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.70/TCPDesk_v3.1.70_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.70 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v3169">Novidades</a> ·
+  <a href="#novidades-da-v3170">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,14 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.70
+
+- Na Execução em massa, cole listas no formato Nome (IP). O endereço entre parênteses identifica cada equipamento.
+- Use as caixas ou selecione linhas com Ctrl e Shift para tirar vários equipamentos da lista de uma vez, sem apagar os cadastros.
+- Dê dois cliques em uma linha para abrir a conexão daquele equipamento.
+- Ao colar uma sequência com show, sh ou display em um terminal, o TCPDesk reconhece a pausa --More-- e aguarda o prompt antes de enviar o próximo comando.
+- A barra do terminal mostra a porta apenas quando ela difere da padrão do protocolo.
 
 ## Novidades da v3.1.69
 
@@ -492,7 +500,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.69](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.69).
+[Ver a publicação da v3.1.70](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.70).
 
 ## Galeria
 
@@ -545,7 +553,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.69](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.69): `TCPDesk_v3.1.69_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.70](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.70): `TCPDesk_v3.1.70_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -564,9 +572,17 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.69** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.70** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 12 services and 11 tools in **Settings › General › Services and tools**. Both tabs stay visible even when nothing is installed. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.70
+
+- In Bulk execution, paste lists in Name (IP) format. The address in parentheses identifies each device.
+- Use checkboxes or select rows with Ctrl and Shift to remove multiple devices from the list without deleting saved entries.
+- Double-click a row to open a connection to that device.
+- When pasting a sequence with show, sh or display in one terminal, TCPDesk handles the --More-- pause and waits for the prompt before sending the next command.
+- The terminal bar shows the port only when it differs from the protocol default.
 
 ### What's new in v3.1.69
 
@@ -1024,7 +1040,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.69 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.69): `TCPDesk_v3.1.69_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.70 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.70): `TCPDesk_v3.1.70_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
