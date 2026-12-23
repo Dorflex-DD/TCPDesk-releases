@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.74-0B5CAD" alt="Versão 3.1.74">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.75-0B5CAD" alt="Versão 3.1.75">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.74/TCPDesk_v3.1.74_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.74 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.75/TCPDesk_v3.1.75_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.75 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v3174">Novidades</a> ·
+  <a href="#novidades-da-v3175">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,15 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.75
+
+- O botão Copiar tudo do rodapé copia a saída completa do terminal mesmo depois de vários saltos SSH. Clique no endereço para copiar o IP atual.
+- Clique com o botão direito em Terminais e abra Saídas dos terminais para copiar todas as saídas, salvar um TXT único ou gerar um TXT por aba.
+- As abas exibem nomes longos até o limite da faixa e mantêm os ícones alinhados ao trocar de terminal.
+- Durante um salto SSH, a mesma seta curva acompanha o nome atual na aba e o endereço atual no rodapé.
+- O menu Copiar ganhou a opção A senha. Ela fica desativada durante saltos SSH para proteger a credencial da sessão de origem.
+- O item Seleção saiu do menu Copiar. A cópia ao selecionar e o atalho Ctrl+Shift+C continuam disponíveis.
 
 ## Novidades da v3.1.74
 
@@ -529,7 +538,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.74](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.74).
+[Ver a publicação da v3.1.75](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.75).
 
 ## Galeria
 
@@ -582,7 +591,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.74](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.74): `TCPDesk_v3.1.74_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.75](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.75): `TCPDesk_v3.1.75_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -601,9 +610,18 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.74** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.75** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 12 services and 11 tools in **Settings › General › Services and tools**. Both tabs stay visible even when nothing is installed. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.75
+
+- The Copy all button in the status bar copies the full terminal output even after multiple SSH hops. Click the address to copy the current IP.
+- Right-click Terminals and open Terminal output to copy all outputs or save them in one TXT file or a separate TXT file per tab.
+- Tabs display long names up to the width of the tab strip and keep icons aligned when switching terminals.
+- During an SSH hop, the same curved arrow marks the current name in the tab and the current address in the status bar.
+- The Copy menu now includes Password. This option is disabled during SSH hops to protect the original session's credentials.
+- Selection was removed from the Copy menu. Copy on selection and Ctrl+Shift+C remain available.
 
 ### What's new in v3.1.74
 
@@ -1098,7 +1116,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.74 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.74): `TCPDesk_v3.1.74_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.75 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.75): `TCPDesk_v3.1.75_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
