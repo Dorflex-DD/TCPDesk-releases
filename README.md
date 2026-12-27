@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.96-0B5CAD" alt="Versão 3.1.96">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.97-0B5CAD" alt="Versão 3.1.97">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.96/TCPDesk_v3.1.96_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.96 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.97/TCPDesk_v3.1.97_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.97 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v3196">Novidades</a> ·
+  <a href="#novidades-da-v3197">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -35,10 +35,16 @@
 | 🚀 **Execução em massa** | Os mesmos comandos em dezenas de equipamentos ao mesmo tempo, com ok/nok, motivo da falha e a saída de cada um. |
 | 📁 **Arquivos em lote** | Enviar e baixar arquivos para vários equipamentos de uma vez, com a situação de cada linha. |
 | 🌐 **Túneis e Socks** | Socks e proxy por pasta ou por equipamento, com herança; túneis prontos para usar. |
-| 🛠️ **Servidores e ferramentas** | Instale os 12 serviços e as 11 ferramentas individualmente em **Configurações › Geral › Serviços e ferramentas**. As abas permanecem disponíveis mesmo sem itens instalados. |
+| 🛠️ **Servidores e ferramentas** | Instale os 17 serviços e as 18 ferramentas individualmente em **Configurações › Geral › Serviços e ferramentas**. As abas permanecem disponíveis mesmo sem itens instalados. |
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.97
+
+- Na Execução em massa, Copiar erros reúne as falhas por equipamento. Parar comandos no erro fica desligado por padrão.
+- Sete novas ferramentas permitem revisar comandos, analisar interfaces, auditar, coletar, agendar e comparar configurações.
+- Cinco serviços opcionais incluem Syslog, SNMP Trap, NTP, Webhook e Arquivos de configuração.
 
 ## Novidades da v3.1.96
 
@@ -665,7 +671,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.96](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.96).
+[Ver a publicação da v3.1.97](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.97).
 
 ## Galeria
 
@@ -718,7 +724,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.96](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.96): `TCPDesk_v3.1.96_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.97](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.97): `TCPDesk_v3.1.97_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -737,9 +743,15 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.96** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.97** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
-Choose from 12 services and 11 tools in **Settings › General › Services and tools**. Both tabs stay visible even when nothing is installed. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+Choose from 17 services and 18 tools in **Settings › General › Services and tools**. Both tabs stay visible even when nothing is installed. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.97
+
+- In bulk execution, Copy errors collects failures by device. Stop on error is off by default.
+- Seven new tools let you preview and check commands, analyze interfaces, audit, collect, schedule and compare configurations.
+- Five optional services include Syslog, SNMP Trap, NTP, Webhook and Configuration files.
 
 ### What's new in v3.1.96
 
@@ -1370,7 +1382,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.96 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.96): `TCPDesk_v3.1.96_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.97 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.97): `TCPDesk_v3.1.97_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
