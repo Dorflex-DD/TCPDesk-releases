@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.103/TCPDesk_v3.1.103_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.103 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v31101">Novidades</a> ·
+  <a href="#novidades-da-v31103">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
