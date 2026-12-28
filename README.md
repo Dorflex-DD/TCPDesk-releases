@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.104-0B5CAD" alt="Versão 3.1.104">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.105-0B5CAD" alt="Versão 3.1.105">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.104/TCPDesk_v3.1.104_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.104 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.105/TCPDesk_v3.1.105_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.105 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v31104">Novidades</a> ·
+  <a href="#novidades-da-v31105">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,17 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.105
+
+- No menu do terminal, as Ferramentas usadas com o equipamento à vista abrem em janela, sem cobrir a tela inteira: Repetir comando, Monitorar, Diagnóstico, Cliente SNMP, Teste HTTP, Conferir certificado, Histórico de logs e Resumo do equipamento. O botão Acoplar transforma a janela em aba.
+- No resultado da Execução em massa, o duplo clique na linha abre o terminal do equipamento e o Enter expande a saída.
+- Em Copiar erros, o relatório Agrupados não junta mais comandos diferentes que aparecem ocultos.
+- Terminais fechados liberam a memória que usavam.
+- Ao colar várias linhas no terminal, o TCPDesk aguarda o prompt após ping e traceroute antes de enviar o comando seguinte.
+- Os servidores com senha exigem uma credencial própria. A senha salva deve ser legível. Novas configurações usam o endereço local. Servidores Socks4 e Socks4a aceitam apenas conexões locais.
+- Na Execução em massa, as listas e o editor rolam separadamente. Endereço fica visível ao rolar para o lado e os indicadores ficam mais juntos.
+- Ao copiar a configuração para a inicialização, a pergunta de gravação (y/n) do Dell aceita a resposta explícita na linha seguinte. Sem resposta, a execução informa a confirmação pendente.
 
 ## Novidades da v3.1.104
 
@@ -722,7 +733,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.104](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.104).
+[Ver a publicação da v3.1.105](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.105).
 
 ## Galeria
 
@@ -775,7 +786,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.104](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.104): `TCPDesk_v3.1.104_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.105](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.105): `TCPDesk_v3.1.105_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ## Como atualizar
@@ -794,9 +805,20 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.104** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
+**TCPDesk v3.1.105** is a network workstation for Windows: SSH, Telnet, serial and RDP terminals in tabs, bulk command execution, batch file transfer, tunnels and Socks, network servers and tools, credential vaults and 3 visual styles (Modern light/dark, Windows 7 and Windows 7 Classic), switched instantly in Settings › Appearance.
 
 Choose from 18 services and 18 tools in **Settings › General › Services and tools**. Both tabs stay visible even when nothing is installed. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.105
+
+- In the terminal menu, the Tools used while watching the device open in a window instead of covering the whole screen: Repeat command, Monitor, Diagnostics, SNMP Client, HTTP Test, Check Certificate, Log History and Device summary. The Dock button turns the window into a tab.
+- In the Bulk Execution result, double-clicking a row opens the device terminal and Enter expands the output.
+- In Copy errors, the Grouped report no longer merges different commands that are shown as hidden.
+- Closed terminals release the memory they were using.
+- When pasting multiple lines, the terminal waits for the prompt after ping and traceroute before sending the next command.
+- Password-based servers require explicit credentials. Saved passwords must be readable. New configurations use the loopback address. Socks4 and Socks4a servers only accept local connections.
+- In Bulk Execution, the lists and the editor scroll separately. The address stays visible when scrolling sideways and the counters sit closer together.
+- When copying the running configuration to startup, the Dell save prompt (y/n) accepts an explicit reply on the next line. Without a reply, the run reports the pending confirmation.
 
 ### What's new in v3.1.104
 
@@ -1484,7 +1506,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.104 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.104): `TCPDesk_v3.1.104_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.105 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.105): `TCPDesk_v3.1.105_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### How to update
