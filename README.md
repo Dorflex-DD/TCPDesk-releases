@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.107-0B5CAD" alt="Versão 3.1.107">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.108-0B5CAD" alt="Versão 3.1.108">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.107/TCPDesk_v3.1.107_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.107 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.108/TCPDesk_v3.1.108_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.108 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v31107">Novidades</a> ·
+  <a href="#novidades-da-v31108">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,12 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.108
+
+- **Atualização automática.** A opção vem ligada para **Serviços** e **Ferramentas**. Se você já alterou essa preferência em uma das abas, o TCPDesk mantém sua escolha.
+- **Seus módulos.** Ao abrir, o TCPDesk busca atualizações para os módulos instalados e tenta recuperar os que você já tinha escolhido. A atualização automática respeita a preferência de cada aba. Os outros módulos continuam opcionais.
+- **Atualizar todos.** O botão permanece habilitado durante a verificação. Se você clicar enquanto o TCPDesk consulta os pacotes, a atualização começa assim que a consulta terminar. Vários cliques fazem um único pedido.
 
 ## Novidades da v3.1.107
 
@@ -748,7 +754,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.107](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.107).
+[Ver a publicação da v3.1.108](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.108).
 
 ## Galeria
 
@@ -801,7 +807,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.107](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.107): `TCPDesk_v3.1.107_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.108](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.108): `TCPDesk_v3.1.108_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ### Instalar ou remover módulos
@@ -815,7 +821,7 @@ Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 1. Salve o trabalho e abra **Ajuda › Verificar atualização**.
 2. Em **Configurações › Geral › Atualizações**, clique em **Verificar atualização**.
 3. Se houver uma versão nova, clique em **Baixar e instalar**. O TCPDesk verifica o pacote, faz uma cópia de segurança e reinicia.
-4. Depois que o TCPDesk reabrir, entre em **Configurações › Geral › Serviços e ferramentas** e clique em **Atualizar todos**. Essa ação recupera os módulos escolhidos anteriormente e atualiza os instalados. Os demais continuam opcionais.
+4. Ao reabrir, o TCPDesk verifica os módulos com **Atualização automática** ligada. Para atualizar manualmente os módulos escolhidos nas duas abas, abra **Configurações › Geral › Serviços e ferramentas** e clique em **Atualizar todos**.
 
 Para consultar as atualizações dos módulos, use **Verificar atualizações** nessa mesma tela. Se aparecer **Reabra o TCPDesk**, feche e abra o aplicativo para concluir.
 
@@ -829,9 +835,15 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.107** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
+**TCPDesk v3.1.108** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
 
 Choose from 21 tools and 18 services in **Settings › General › Services and tools**. Hover over a name or icon to see what each module does. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.108
+
+- **Automatic updates.** Updates are on by default for **Services** and **Tools**. TCPDesk keeps any preferences you already set for each tab.
+- **Your modules.** At startup, TCPDesk checks installed modules for updates and tries to restore any missing modules you previously selected. It respects each tab’s update setting and leaves unselected modules uninstalled.
+- **Update all.** The button stays enabled during a check. If you click it while TCPDesk is checking packages, the update starts when the check finishes. Repeated clicks count as one request.
 
 ### What's new in v3.1.107
 
@@ -1545,7 +1557,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.107 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.107): `TCPDesk_v3.1.107_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.108 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.108): `TCPDesk_v3.1.108_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### Install or remove modules
@@ -1559,7 +1571,7 @@ TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 1. Save your work and open **Help › Check for Updates**.
 2. In **Settings › General › Updates**, click **Check for Updates**.
 3. If an update is available, click **Download and Install**. TCPDesk verifies the package, backs up your data and restarts.
-4. Once TCPDesk reopens, go to **Settings › General › Services and tools** and click **Update all**. This restores your previous module selections and updates installed modules. Other modules remain optional.
+4. When TCPDesk reopens, it checks modules with **Automatic updates** enabled. To update your selected modules across both tabs manually, open **Settings › General › Services and tools** and click **Update all**.
 
 To check for module updates, click **Check for updates** on the same screen. If you see **Reopen TCPDesk**, close and reopen the app to finish.
 
