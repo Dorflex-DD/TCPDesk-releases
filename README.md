@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.109-0B5CAD" alt="Versão 3.1.109">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.110-0B5CAD" alt="Versão 3.1.110">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.109/TCPDesk_v3.1.109_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.109 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.110/TCPDesk_v3.1.110_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.110 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v31109">Novidades</a> ·
+  <a href="#novidades-da-v31110">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,16 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.110
+
+- **Execução em massa.** A tela não trava nem treme mais com a escala do Windows em 125%, 150% ou 175%. O defeito entrou na v3.1.105. No campo Comandos, girar a roda rápido não perde mais giros.
+- **Abas.** As abas voltam a ter o efeito de uma por cima da outra, como em um fichário. A aba escolhida fica na frente, com sombra sobre as vizinhas, e as de trás ficam em cinza.
+- **Onde vale.** Na fileira de cima, nos terminais, nas telas abertas e na Calculadora de IP, nos temas claro e escuro e no estilo Windows 7. O nome e o × continuam livres.
+- **Painel.** O botão com a casinha fica sempre no começo de todas as abas da faixa, no mesmo lugar. Ícones, nomes e margens da faixa e das abas ficam alinhados.
+- **Lote.** Enviar e Baixar em lote seguem o visual da Execução em massa: listas em destaque sobre o fundo cinza, ícones nos títulos e nos filtros e tudo começando na mesma borda.
+- **Repetidor.** Em Ferramentas, abre na frente do terminal e deixa escolher um equipamento SSH aberto ou abrir um do cofre. O Iniciar só liga com a conexão pronta.
+- **Terminais.** Ao fechar o Repetidor e as outras ferramentas abertas pelo terminal, a aba Terminais continua escolhida.
 
 ## Novidades da v3.1.109
 
@@ -765,7 +775,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.109](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.109).
+[Ver a publicação da v3.1.110](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.110).
 
 ## Galeria
 
@@ -818,7 +828,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.109](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.109): `TCPDesk_v3.1.109_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.110](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.110): `TCPDesk_v3.1.110_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ### Instalar ou remover módulos
@@ -846,9 +856,19 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.109** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
+**TCPDesk v3.1.110** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
 
 Choose from 21 tools and 18 services in **Settings › General › Services and tools**. Hover over a name or icon to see what each module does. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.110
+
+- **Mass execution.** The screen no longer freezes or shakes when Windows display scaling is 125%, 150%, or 175%. The problem started in v3.1.105. In the Commands field, fast mouse wheel turns are no longer lost.
+- **Tabs.** Tabs overlap again, like a file folder. The selected tab sits in front and casts a shadow over its neighbors, and the tabs behind are gray.
+- **Where it applies.** The top row, terminals, open screens and the IP Calculator, in the light and dark themes and in the Windows 7 style. The name and the × stay clear.
+- **Dashboard.** The home button is always first on every ribbon tab, in the same place. Icons, names and margins line up across the ribbon and tabs.
+- **Batch.** Batch upload and download follow the Mass execution look: lists stand out on the gray background, titles and filters have icons, and everything starts at the same edge.
+- **Repeater.** From Tools, it opens in front of the terminal and lets you choose an open SSH device or open one from the vault. Start is enabled only when the connection is ready.
+- **Terminals.** When you close the Repeater or other tools opened from the terminal, the Terminals tab stays selected.
 
 ### What's new in v3.1.109
 
@@ -1579,7 +1599,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.109 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.109): `TCPDesk_v3.1.109_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.110 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.110): `TCPDesk_v3.1.110_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### Install or remove modules
