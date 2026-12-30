@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.110-0B5CAD" alt="Versão 3.1.110">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.111-0B5CAD" alt="Versão 3.1.111">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.110/TCPDesk_v3.1.110_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.110 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.111/TCPDesk_v3.1.111_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.111 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v31110">Novidades</a> ·
+  <a href="#novidades-da-v31111">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -39,6 +39,15 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+
+## Novidades da v3.1.111
+
+- **Novo equipamento.** O link Nova pasta, junto do campo Pasta, cria a pasta ali mesmo e já a deixa escolhida. O cadastro não confere mais o que foi digitado nem mostra erros. O Nome vem antes do endereço.
+- **Cadastro e importação.** A porta escrita junto do endereço vai para o campo Porta. O mesmo IP com portas diferentes entra como equipamentos separados, cada um com a sua senha. Listas com pasta, IP e nome entram com cada dado no lugar certo.
+- **Abas.** As duas fileiras ficam separadas por uma linha fina e um respiro. Os cantos e o fio da aba escolhida aparecem inteiros.
+- **Faixa.** A casinha do Painel ficou maior e no centro do quadro.
+- **Terminais.** O menu do botão direito na lista de terminais da barra lateral tem o mesmo tamanho da lista.
+- **Diagnóstico.** A tela Diagnóstico saiu do menu Ferramentas e do programa. O Histórico de logs continua no menu Ferramentas do terminal.
 
 ## Novidades da v3.1.110
 
@@ -775,7 +784,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.110](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.110).
+[Ver a publicação da v3.1.111](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.111).
 
 ## Galeria
 
@@ -828,7 +837,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.110](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.110): `TCPDesk_v3.1.110_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.111](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.111): `TCPDesk_v3.1.111_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ### Instalar ou remover módulos
@@ -856,9 +865,18 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.110** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
+**TCPDesk v3.1.111** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
 
 Choose from 21 tools and 18 services in **Settings › General › Services and tools**. Hover over a name or icon to see what each module does. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.111
+
+- **New device.** The New Folder link next to the Folder field creates the folder right there and selects it. Adding devices no longer checks what you typed or shows errors. Name comes before the address.
+- **Setup and import.** A port typed with the address goes to the Port field. The same IP with different ports is added as separate devices, each with its own password. Lists with folder, IP and name put each value in the right place.
+- **Tabs.** A thin line and a small gap separate the two rows. The corners and the colored line of the selected tab are fully visible.
+- **Ribbon.** The Dashboard home icon is larger and centered in its group.
+- **Terminals.** The right-click menu in the sidebar terminal list now matches the size of the list.
+- **Diagnostics.** The Diagnostics screen was removed from the Tools menu and from the program. Log history is still in the terminal's Tools menu.
 
 ### What's new in v3.1.110
 
@@ -1599,7 +1617,7 @@ Also includes the changes from 3.1.12, which was never published.
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.110 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.110): `TCPDesk_v3.1.110_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.111 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.111): `TCPDesk_v3.1.111_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### Install or remove modules
