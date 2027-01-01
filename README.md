@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.114-0B5CAD" alt="Versão 3.1.114">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.115-0B5CAD" alt="Versão 3.1.115">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.114/TCPDesk_v3.1.114_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.114 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.115/TCPDesk_v3.1.115_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.115 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v31114">Novidades</a> ·
+  <a href="#novidades-da-v31115">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#uso-por-assistente-mcp">Uso por assistente</a> ·
   <a href="#galeria">Galeria</a> ·
@@ -41,6 +41,17 @@
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
 | 🔌 **Uso por assistente (MCP)** | Um assistente com suporte a MCP, no mesmo computador, usa o TCPDesk sem abrir janela. Você escolhe o que ele pode em cada cofre, e o que altera pede confirmação. |
+
+## Novidades da v3.1.115
+
+- **Execuções.** O botão Limpar histórico volta a aparecer, ao lado de Abrir resultado, e o Fechar cabe inteiro na janela pequena.
+- **Execução em massa.** O resumo ao lado de Opções ocupa no máximo duas linhas. Passe o mouse para ver tudo.
+- **Execução em massa.** Na saída por equipamento, passe o mouse em um endereço cortado para ver o endereço inteiro.
+- **Terminal.** Com dois terminais lado a lado e a escala em 125% ou 150%, o campo Localizar aparece inteiro, sem encostar na borda de baixo.
+- **Configurações.** Em aba, na janela pequena, os botões e os campos não são mais cortados à direita. Em 150%, Voltar à versão anterior e Restaurar configurações mostram o texto inteiro.
+- **Janela principal.** Os ícones pequenos da faixa mudam de tamanho junto com a escala, sem precisar abrir o programa de novo.
+- **Túneis SSH.** Com a lista vazia e a janela pequena, a tabela rola para o lado até a última coluna.
+- **Servidores Socks e Proxy.** Na janela pequena, o aviso comprido do rodapé termina em reticências, e o texto inteiro aparece ao passar o mouse.
 
 ## Novidades da v3.1.114
 
@@ -813,7 +824,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.114](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.114).
+[Ver a publicação da v3.1.115](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.115).
 
 ## Uso por assistente (MCP)
 
@@ -931,7 +942,7 @@ Esta é a primeira versão do recurso. Comece por consultas e confira o resultad
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.114](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.114): `TCPDesk_v3.1.114_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.115](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.115): `TCPDesk_v3.1.115_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ### Instalar ou remover módulos
@@ -959,9 +970,20 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.114** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
+**TCPDesk v3.1.115** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
 
 Choose from 21 tools and 18 services in **Settings › General › Services and tools**. Hover over a name or icon to see what each module does. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.115
+
+- **Runs.** The Clear history button shows again, next to Open Result, and Close fits in full in a small window.
+- **Bulk execution.** The summary next to Options takes up to two lines. Hover over it to see everything.
+- **Bulk execution.** In Output per Device, hover over a cut-off address to see the full address.
+- **Terminal.** With two terminals side by side at 125% or 150% scale, the Find field shows in full, without touching the bottom edge.
+- **Settings.** In a tab, in a small window, buttons and fields are no longer cut off on the right. At 150%, Revert to prior version and Restore Settings show their full text.
+- **Main window.** The small ribbon icons change size along with the scale, without reopening the program.
+- **SSH Tunnels.** With an empty list and a small window, the table scrolls sideways to the last column.
+- **Socks and Proxy servers.** In a small window, a long footer message ends with an ellipsis, and the full text shows when you hover over it.
 
 ### What's new in v3.1.114
 
@@ -1803,7 +1825,7 @@ This is the first version of the feature. Start with queries and check the resul
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.114 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.114): `TCPDesk_v3.1.114_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.115 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.115): `TCPDesk_v3.1.115_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### Install or remove modules
