@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.116-0B5CAD" alt="Versão 3.1.116">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.117-0B5CAD" alt="Versão 3.1.117">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.116/TCPDesk_v3.1.116_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.116 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.117/TCPDesk_v3.1.117_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.117 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v31116">Novidades</a> ·
+  <a href="#novidades-da-v31117">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#uso-por-assistente-mcp">Uso por assistente</a> ·
   <a href="#galeria">Galeria</a> ·
@@ -41,6 +41,12 @@
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
 | 🔌 **Uso por assistente (MCP)** | Um assistente com suporte a MCP, no mesmo computador, usa o TCPDesk sem abrir janela. Você escolhe o que ele pode em cada cofre, e o que altera pede confirmação. |
+
+## Novidades da v3.1.117
+
+- **Inglês.** Os erros do Inventário, os motivos em Últimas nas telas de servidor e os avisos que o programa põe no fim da saída do equipamento agora aparecem em inglês.
+- **Inglês.** O Console pela rede tem um nome só, Network Console, no menu, nas janelas e nas dicas.
+- **Execução em massa.** Uma falha ao resolver o nome do equipamento não aparece mais como Tempo esgotado.
 
 ## Novidades da v3.1.116
 
@@ -836,7 +842,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.116](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.116).
+[Ver a publicação da v3.1.117](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.117).
 
 ## Uso por assistente (MCP)
 
@@ -954,7 +960,7 @@ Esta é a primeira versão do recurso. Comece por consultas e confira o resultad
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.116](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.116): `TCPDesk_v3.1.116_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.117](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.117): `TCPDesk_v3.1.117_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ### Instalar ou remover módulos
@@ -982,9 +988,15 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.116** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
+**TCPDesk v3.1.117** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
 
 Choose from 21 tools and 18 services in **Settings › General › Services and tools**. Hover over a name or icon to see what each module does. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.117
+
+- **English.** Inventory errors, the reasons under Latest on the server screens and the notices the program adds at the end of the device output now show in English.
+- **English.** Network Console now has a single name in the menu, the windows and the hints.
+- **Bulk execution.** A failure to resolve the device name no longer shows as Timed out.
 
 ### What's new in v3.1.116
 
@@ -1849,7 +1861,7 @@ This is the first version of the feature. Start with queries and check the resul
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.116 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.116): `TCPDesk_v3.1.116_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.117 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.117): `TCPDesk_v3.1.117_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### Install or remove modules
