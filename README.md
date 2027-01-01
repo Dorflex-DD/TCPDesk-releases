@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.113-0B5CAD" alt="Versão 3.1.113">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.114-0B5CAD" alt="Versão 3.1.114">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,10 +12,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.113/TCPDesk_v3.1.113_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.113 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.114/TCPDesk_v3.1.114_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.114 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v31113">Novidades</a> ·
+  <a href="#novidades-da-v31114">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
+  <a href="#uso-por-assistente-mcp">Uso por assistente</a> ·
   <a href="#galeria">Galeria</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
   <a href="#english">English</a>
@@ -39,6 +40,22 @@
 | 🔑 **Cofres e credenciais** | Cofres e pastas por cliente, rede ou local; credenciais, Socks e OTP compartilhados por pasta, com a proteção do Windows. |
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
+| 🔌 **Uso por assistente (MCP)** | Um assistente com suporte a MCP, no mesmo computador, usa o TCPDesk sem abrir janela. Você escolhe o que ele pode em cada cofre, e o que altera pede confirmação. |
+
+## Novidades da v3.1.114
+
+- **Uso por assistente (MCP).** Um assistente com suporte a MCP, neste computador, usa o TCPDesk sem abrir janela, mesmo com ele fechado. Cadastra e consulta equipamentos, executa comandos, transfere arquivos e usa as ferramentas de rede e alguns serviços.
+- **Como ligar.** Se o TCPDesk já foi aberto ou já tem cadastro, a opção vem desligada. Ligue em **Configurações › Serviços e ferramentas › Ferramentas**, copie a configuração para o assistente e escolha o que ele pode em cada cofre.
+- **Senhas e confirmação.** As senhas salvas no TCPDesk nunca vão na conversa; notas, macros, comandos e respostas dos equipamentos podem conter senhas. O que altera ou exclui pede confirmação, e o que o assistente faz fica registrado em um log. Desligar vale na hora, até no meio de uma tarefa.
+- **Só pela tela.** RDP, VNC, navegador, serial, WebDAV, S3, código OTP, restaurar backup e alguns servidores continuam só pela tela. É a primeira versão deste recurso: comece por consultas e confira o resultado.
+- **Telas.** Todas as que abrem em aba, menos o terminal, começam no mesmo ponto, à mesma distância da borda e das abas. Na janela pequena, os botões ficam ao alcance.
+- **Conexões.** Ligar ao mesmo tempo, pela primeira vez, dois serviços que usam o certificado ou a chave SSH do TCPDesk não falha mais.
+- **Terminal.** Localizar na saída destaca também o endereço, e a dica do link mostra o endereço antes do nome. Com dois terminais lado a lado, o protocolo volta a aparecer na barra.
+- **Janela principal.** Os menus Cores e Zoom não passam da borda com a escala em 150%, e o botão Inspetor e a seta da lista de abas aparecem inteiros. A lista reabre logo depois de fechar.
+- **Configurações.** A página Copiar e colar não trava mais o programa no estilo Windows 7 com a escala em 150%, e Cancelar desfaz as mudanças também na primeira vez.
+- **Aparência.** As tabelas não têm mais linhas alternadas, a árvore vazia mostra o que fazer e, na versão em inglês, textos que ainda apareciam em português foram traduzidos.
+- **Memória.** As janelas de credencial, OTP e Socks são liberadas depois de fechadas.
+- **Certificados.** **Ver detalhes** e **Converter certificado** agora abrem arquivos .p7b. Se o arquivo tiver mais de um certificado, **Ver detalhes** mostra todos.
 
 ## Novidades da v3.1.113
 
@@ -796,7 +813,72 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.113](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.113).
+[Ver a publicação da v3.1.114](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.114).
+
+## Uso por assistente (MCP)
+
+A partir da v3.1.114, o TCPDesk tem um servidor MCP local. Um assistente com suporte a MCP, no mesmo computador, usa o TCPDesk sem abrir janela, mesmo com o programa fechado.
+
+| | |
+|---|---|
+| **Cadastro** | Consultar, criar e editar cofres, pastas, equipamentos, credenciais e Socks. Pastas, equipamentos, credenciais e Socks excluídos vão para a Lixeira. |
+| **Equipamentos** | Testar a conexão, executar comandos por SSH ou Telnet em um ou vários, manter uma sessão aberta e coletar as respostas em arquivos. |
+| **Arquivos** | Baixar e enviar por SFTP, SCP e FTP. FTPS ainda não foi testado. |
+| **Histórico** | Guardar e comparar a configuração dos equipamentos e ler os logs. |
+| **Rede** | Calculadora de IP, varredura, monitor de IPs, SNMP, inventário, teste HTTP e certificados. |
+| **Serviços** | TFTP, Syslog, SNMP Trap, NTP, Socks, Proxy HTTP/HTTPS, encaminhamento de portas e túneis SSH. Ficam ligados só enquanto o assistente está aberto. |
+
+As ferramentas e os serviços opcionais precisam estar instalados. Se faltar um, o assistente diz qual é e pergunta antes de instalar.
+
+### Ligar e configurar
+
+1. Abra **Configurações › Serviços e ferramentas › Ferramentas** e ligue **Uso por assistente (MCP)**. Se o TCPDesk já foi aberto ou já tem cadastro, a opção vem desligada. Em uma pasta nova, o assistente pode criar o primeiro cadastro, e ela já fica ligada.
+2. No mesmo lugar, clique em **Copiar comando**, **Copiar TOML** ou **Copiar JSON** e cole na configuração do assistente.
+3. Abra uma conversa nova no assistente e peça a situação do TCPDesk.
+
+Exemplo em JSON:
+
+```json
+{
+  "mcpServers": {
+    "tcpdesk": {
+      "command": "C:\\TCPDesk\\tcpdesk.exe",
+      "args": ["mcp"]
+    }
+  }
+}
+```
+
+Exemplo em TOML:
+
+```toml
+[mcp_servers.tcpdesk]
+command = "C:\\TCPDesk\\tcpdesk.exe"
+args = ["mcp"]
+tool_timeout_sec = 900
+```
+
+O caminho do programa faz parte da configuração. Se mudar a pasta de lugar, copie de novo.
+
+### Senhas, confirmação e registro
+
+- **Senhas.** As salvas no TCPDesk nunca vão na conversa. Para digitar uma, use o TCPDesk ou, com ele fechado, o terminal: `tcpdesk.exe mcp-senha <cofre> <credencial>`. Notas, macros, comandos e respostas dos equipamentos podem conter senhas: o programa esconde as que reconhece, não todas.
+- **Confirmação.** O que altera ou exclui mostra um resumo e espera o seu sim na conversa. Consultas e itens novos do cadastro, em geral, não pedem. Quem pergunta é o assistente: use um em que você confia.
+- **Cofres.** Em cada um, escolha **Acesso completo**, **Só consulta** ou **Bloqueado**. Desligar o uso por assistente ou mudar um cofre vale na hora, até no meio de uma tarefa. O que já foi enviado ao equipamento não volta.
+- **Respostas.** O que os equipamentos respondem vai para o assistente. Em equipamento de cliente, use só com autorização.
+- **Registro.** O que o assistente faz fica em um log na pasta `diagnosticos` do programa, sem as senhas salvas e sem as respostas dos equipamentos. Senha escrita em um comando é escondida nos formatos mais comuns, não em todos.
+- **Programa aberto.** Com o TCPDesk aberto, o assistente consulta o cadastro, mas só a tela altera.
+
+### O que continua só pela tela
+
+- **Conexões.** RDP, VNC, navegador, serial e console.
+- **Arquivos.** WebDAV, S3, SMB e a edição de arquivos no equipamento.
+- **Senhas.** Pôr ou trocar chaves privadas, cadastrar e ver códigos OTP e configurar o Shadowsocks. Digitar ou trocar a senha de uma credencial, só na tela ou no terminal, com `mcp-senha`; a de um Socks, só na tela.
+- **Cadastro.** Restaurar backup, fazer backup com senha-mestra, excluir cofre, esvaziar a Lixeira e criar ou editar notas.
+- **Servidores.** FTP, SFTP, HTTP, SSH, SNMP, Console e Túnel TLS, entre outros.
+- **Outros.** Snapshot agendado, inventário por REST, certificados com CA ou .pfx, saída global do Socks e atualização do TCPDesk.
+
+Esta é a primeira versão do recurso. Comece por consultas e confira o resultado antes de alterar equipamentos em uso.
 
 ## Galeria
 
@@ -849,7 +931,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.113](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.113): `TCPDesk_v3.1.113_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.114](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.114): `TCPDesk_v3.1.114_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ### Instalar ou remover módulos
@@ -877,9 +959,24 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.113** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
+**TCPDesk v3.1.114** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
 
 Choose from 21 tools and 18 services in **Settings › General › Services and tools**. Hover over a name or icon to see what each module does. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.114
+
+- **Use by an assistant (MCP).** An assistant that supports MCP, on this computer, uses TCPDesk without opening a window, even when it is closed. It adds and reads devices, runs commands, transfers files and uses the network tools and some services.
+- **How to turn it on.** If TCPDesk has already been opened or already has entries, the option starts turned off. Turn it on in **Settings › Services and tools › Tools**, copy the configuration for the assistant and choose what it can do in each vault.
+- **Passwords and confirmation.** Passwords saved in TCPDesk never go in the conversation; notes, macros, commands and device responses may contain passwords. Whatever changes or deletes asks for confirmation, and what the assistant does is logged. Turning it off takes effect right away, even in the middle of a task.
+- **Only on the screen.** RDP, VNC, browser, serial, WebDAV, S3, OTP codes, restoring a backup and some servers are still only on the screen. This is the first version of this feature: start with queries and check the result.
+- **Screens.** Every screen that opens in a tab, except the terminal, starts at the same point, at the same distance from the edge and the tabs. In a small window, the buttons stay within reach.
+- **Connections.** Turning on, at the same time and for the first time, two services that use the TCPDesk certificate or SSH key no longer fails.
+- **Terminal.** Find in the output also highlights the address, and the link tooltip shows the address before the name. With two terminals side by side, the protocol shows in the bar again.
+- **Main window.** The Colors and Zoom menus no longer go past the edge at 150% scale, and the Inspector button and the tab list arrow show in full. The list reopens right after it is closed.
+- **Settings.** The Copy and paste page no longer freezes the program in the Windows 7 style at 150% scale, and Cancel now undoes the changes the first time too.
+- **Appearance.** Tables no longer have alternating rows, the empty tree shows what to do and, in the English version, text that still appeared in Portuguese was translated.
+- **Memory.** The credential, OTP and Socks windows are released after they are closed.
+- **Certificates.** **View Details** and **Convert Certificate** now open .p7b files. If the file has more than one certificate, **View Details** shows all of them.
 
 ### What's new in v3.1.113
 
@@ -1637,11 +1734,76 @@ Also includes the changes from 3.1.12, which was never published.
 
 </details>
 
+### Use by an assistant (MCP)
+
+From v3.1.114 on, TCPDesk has a local MCP server. An assistant that supports MCP, on the same computer, uses TCPDesk without opening a window, even when the program is closed.
+
+| | |
+|---|---|
+| **Entries** | Read, create and edit vaults, folders, devices, credentials and Socks. Deleted folders, devices, credentials and Socks go to the Recycle Bin. |
+| **Devices** | Test the connection, run commands over SSH or Telnet on one or several devices, keep a session open and collect the responses into files. |
+| **Files** | Download and upload over SFTP, SCP and FTP. FTPS has not been tested yet. |
+| **History** | Save and compare device configurations and read the logs. |
+| **Network** | IP Calculator, scan, IP Monitor, SNMP, inventory, HTTP Test and certificates. |
+| **Services** | TFTP, Syslog, SNMP Trap, NTP, Socks, HTTP/HTTPS Proxy, port forwarding and SSH tunnels. They stay on only while the assistant is open. |
+
+Optional tools and services must be installed. If one is missing, the assistant says which one and asks before installing it.
+
+#### Turn it on and set it up
+
+1. Open **Settings › Services and tools › Tools** and turn on **Use by an assistant (MCP)**. If TCPDesk has already been opened or already has entries, the option starts turned off. In a new folder, the assistant can create the first entries, and it is already on.
+2. In the same place, click **Copy command**, **Copy TOML** or **Copy JSON** and paste it into the assistant's settings.
+3. Start a new conversation in the assistant and ask for the TCPDesk status.
+
+JSON example:
+
+```json
+{
+  "mcpServers": {
+    "tcpdesk": {
+      "command": "C:\\TCPDesk\\tcpdesk.exe",
+      "args": ["mcp"]
+    }
+  }
+}
+```
+
+TOML example:
+
+```toml
+[mcp_servers.tcpdesk]
+command = "C:\\TCPDesk\\tcpdesk.exe"
+args = ["mcp"]
+tool_timeout_sec = 900
+```
+
+The program path is part of the configuration. If you move the folder, copy it again.
+
+#### Passwords, confirmation and log
+
+- **Passwords.** The ones saved in TCPDesk never go in the conversation. To type one, use TCPDesk or, with it closed, a terminal: `tcpdesk.exe mcp-senha <vault> <credential>`. Notes, macros, commands and device responses may contain passwords: the program hides the ones it recognizes, not all of them.
+- **Confirmation.** Whatever changes or deletes shows a summary and waits for your yes in the conversation. Queries and new entries usually do not ask. The assistant is the one asking: use one you trust.
+- **Vaults.** For each one, choose **Full access**, **Query only** or **Blocked**. Turning the use by an assistant off or changing a vault takes effect right away, even in the middle of a task. What was already sent to the device is not undone.
+- **Responses.** What the devices answer goes to the assistant. On a customer's device, use it only with authorization.
+- **Log.** What the assistant does is logged in the program's `diagnosticos` folder, without the saved passwords or the device responses. A password written in a command is hidden in the most common formats, not in all of them.
+- **Program open.** With TCPDesk open, the assistant reads the entries, but only the screen changes them.
+
+#### What is still only on the screen
+
+- **Connections.** RDP, VNC, browser, serial and console.
+- **Files.** WebDAV, S3, SMB and editing files on the device.
+- **Passwords.** Adding or changing private keys, adding and viewing OTP codes, and setting up Shadowsocks. Typing or changing a credential password works only on the screen or in a terminal, with `mcp-senha`; a Socks password, only on the screen.
+- **Entries.** Restoring a backup, making a backup with a master password, deleting a vault, emptying the Recycle Bin and creating or editing notes.
+- **Servers.** FTP, SFTP, HTTP, SSH, SNMP, Console and TLS Tunnel, among others.
+- **Other.** Scheduled snapshots, inventory over REST, certificates with a CA or .pfx, global Socks output and updating TCPDesk.
+
+This is the first version of the feature. Start with queries and check the result before changing devices in use.
+
 ### Download and install
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.113 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.113): `TCPDesk_v3.1.113_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.114 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.114): `TCPDesk_v3.1.114_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### Install or remove modules
