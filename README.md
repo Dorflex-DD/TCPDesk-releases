@@ -1,7 +1,7 @@
 <h1 align="center">TCPDesk</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.120-0B5CAD" alt="Versão 3.1.120">
+  <img src="https://img.shields.io/badge/vers%C3%A3o-v3.1.121-0B5CAD" alt="Versão 3.1.121">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-0078D4" alt="Windows 10 e 11, 64 bits">
   <img src="https://img.shields.io/badge/visuais-Moderno%20%7C%20Windows%207%20%7C%20Cl%C3%A1ssico-2EA44F" alt="3 visuais">
   <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6A737D" alt="Português e inglês">
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.120/TCPDesk_v3.1.120_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.120 (.zip)</b></a> ·
+  <a href="https://github.com/Dorflex-DD/TCPDesk-releases/releases/download/v3.1.121/TCPDesk_v3.1.121_executavel_sem-runtime.zip"><b>⬇️ Baixar a v3.1.121 (.zip)</b></a> ·
   <a href="#como-atualizar">Como atualizar</a> ·
-  <a href="#novidades-da-v31120">Novidades</a> ·
+  <a href="#novidades-da-v31121">Novidades</a> ·
   <a href="#o-que-o-tcpdesk-faz">Funcionalidades</a> ·
   <a href="#uso-por-assistente-mcp">Uso por assistente</a> ·
   <a href="#galeria">Galeria</a> ·
@@ -41,6 +41,13 @@
 | 🎨 **3 visuais** | Moderno (claro ou escuro), Windows 7 e Windows 7 Clássico, com troca na hora em Configurações › Aparência. |
 | 💾 **Backup** | Em **Configurações › Backup**, ative a cópia automática na primeira abertura do dia e escolha quantas manter. O padrão é cinco. |
 | 🔌 **Uso por assistente (MCP)** | Um assistente com suporte a MCP, no mesmo computador, usa o TCPDesk sem abrir janela. Você escolhe o que ele pode em cada cofre, e o que altera pede confirmação. |
+
+## Novidades da v3.1.121
+
+- **Uso por assistente (MCP).** Em inglês, as respostas, os pedidos de confirmação e as explicações das ferramentas saem em inglês. Os nomes das ferramentas não mudam.
+- **Arquivos e registros.** Em inglês, o JSON exportado da execução, os registros novos e os nomes dos arquivos novos também saem em inglês. Quem lê esse JSON com um script próprio precisa ajustar os nomes dos campos.
+- **Servidores e erros.** Em inglês, as respostas dos servidores FTP, SFTP, SCP, HTTP e TFTP, os avisos do Console pela rede e as mensagens de erro do Windows saem em inglês.
+- **Nomes do cadastro.** Em inglês, os nomes que você deu a equipamentos, pastas, cofres, macros e credenciais ficam como você escreveu. Antes, um equipamento "Servidor" podia aparecer como "Server", até nos Modelos de comando e no arquivo exportado. O Comparar abre sempre a sessão escolhida.
 
 ## Novidades da v3.1.120
 
@@ -860,7 +867,7 @@ Inclui também as novidades da 3.1.12, que não chegou a ser publicada.
 
 </details>
 
-[Ver a publicação da v3.1.120](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.120).
+[Ver a publicação da v3.1.121](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.121).
 
 ## Uso por assistente (MCP)
 
@@ -978,7 +985,7 @@ Esta é a primeira versão do recurso. Comece por consultas e confira o resultad
 
 Use Windows 10 ou 11 de 64 bits com o **.NET Desktop Runtime 11 x64** instalado.
 
-1. Baixe o **portátil (.zip)** na [página da v3.1.120](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.120): `TCPDesk_v3.1.120_executavel_sem-runtime.zip`.
+1. Baixe o **portátil (.zip)** na [página da v3.1.121](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.121): `TCPDesk_v3.1.121_executavel_sem-runtime.zip`.
 2. Extraia numa pasta e abra o `tcpdesk.exe`. Os dados ficam dentro da pasta do app.
 
 ### Instalar ou remover módulos
@@ -1006,9 +1013,16 @@ Cada versão traz `SHA256.txt` e `SHA256.txt.sig` para conferir os arquivos. Tam
 
 ## English
 
-**TCPDesk v3.1.120** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
+**TCPDesk v3.1.121** manages SSH, Telnet, serial and RDP sessions in tabs on Windows. Install tools for bulk commands and batch file transfers as needed. In **Settings › Appearance**, switch between Modern (light or dark), Windows 7 and Windows 7 Classic.
 
 Choose from 21 tools and 18 services in **Settings › General › Services and tools**. Hover over a name or icon to see what each module does. In **Settings › Backup**, you can enable a backup on the first launch of the day and choose how many to keep. The default is five.
+
+### What's new in v3.1.121
+
+- **Use by an assistant (MCP).** In English, answers, confirmation requests and tool explanations are now in English. Tool names do not change.
+- **Files and logs.** In English, the exported run JSON, new log entries and new file names are now also in English. If your own script reads this JSON, update the field names.
+- **Servers and errors.** In English, the replies from the FTP, SFTP, SCP, HTTP and TFTP servers, the network Console notices and the Windows error messages are now in English.
+- **Names you gave.** In English, the names of your devices, folders, vaults, macros and credentials stay exactly as you wrote them. Before, a device named "Servidor" could appear as "Server", even in Command templates and in exported files. Compare always opens the session you picked.
 
 ### What's new in v3.1.120
 
@@ -1897,7 +1911,7 @@ This is the first version of the feature. Start with queries and check the resul
 
 TCPDesk requires 64-bit Windows 10 or 11 and **.NET Desktop Runtime 11 x64**.
 
-1. Download the **portable (.zip)** from the [v3.1.120 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.120): `TCPDesk_v3.1.120_executavel_sem-runtime.zip`.
+1. Download the **portable (.zip)** from the [v3.1.121 release page](https://github.com/Dorflex-DD/TCPDesk-releases/releases/tag/v3.1.121): `TCPDesk_v3.1.121_executavel_sem-runtime.zip`.
 2. Extract it to a folder and open `tcpdesk.exe`. Your data stays inside the app folder.
 
 ### Install or remove modules
